@@ -1,0 +1,793 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextDatabase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="texts.xsd" Version="4.24.0">
+  <Languages>
+    <Language Id="GB" />
+  </Languages>
+  <Texts>
+    <TextGroup Id="Group2">
+      <Text Id="F0" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB" Alignment="Left">F0</Translation>
+      </Text>
+      <Text Id="F1" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">F1</Translation>
+      </Text>
+      <Text Id="F2" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">F2</Translation>
+      </Text>
+      <Text Id="F3" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">F3</Translation>
+      </Text>
+      <Text Id="F4" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">F4</Translation>
+      </Text>
+      <Text Id="F5" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">F5</Translation>
+      </Text>
+    </TextGroup>
+    <TextGroup Id="Group1">
+      <Text Id="AlphaMode" Alignment="Left" TypographyId="Mode">
+        <Translation Language="GB">123</Translation>
+      </Text>
+      <Text Id="EnteredText" Alignment="Left" TypographyId="Display">
+        <Translation Language="GB">&lt;placeholder&gt;</Translation>
+      </Text>
+      <Text Id="NumMode" Alignment="Left" TypographyId="Mode">
+        <Translation Language="GB">ABC</Translation>
+      </Text>
+    </TextGroup>
+    <TextGroup Id="Unsorted">
+      <Text Id="__SingleUse_QW5F" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">10000</Translation>
+      </Text>
+      <Text Id="__SingleUse_HIQ6" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_R1YQ" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">   Freq:</Translation>
+      </Text>
+      <Text Id="__SingleUse_8X64" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Warning:&#10;&#10;Communication Error.  Please Press Reset</Translation>
+      </Text>
+      <Text Id="__SingleUse_P3MA" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_QHZS" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB"> &lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_1PKK" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Press to Continue</Translation>
+      </Text>
+      <Text Id="__SingleUse_YJ9O" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Warning:&#10;&#10;Initial Settings Could not be Restored&#10;&#10;Safe Values Restored</Translation>
+      </Text>
+      <Text Id="__SingleUse_9411" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">-11</Translation>
+      </Text>
+      <Text Id="__SingleUse_6S5B" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_C6WK" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Remaining:&lt;value&gt; s</Translation>
+      </Text>
+      <Text Id="__SingleUse_5JFY" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Remaining:&lt;value&gt; min</Translation>
+      </Text>
+      <Text Id="__SingleUse_4K5L" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Above Range&#10;External Display Only</Translation>
+      </Text>
+      <Text Id="__SingleUse_2403" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_20GC" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_UYS0" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_AOIR" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_U3N0" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">   Average:</Translation>
+      </Text>
+      <Text Id="__SingleUse_M5NQ" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_4ABT" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_6WQB" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">   Average:</Translation>
+      </Text>
+      <Text Id="__SingleUse_QKJJ" Alignment="Left" TypographyId="AHS_TEXT">
+        <Translation Language="GB">MZQT</Translation>
+      </Text>
+      <Text Id="__SingleUse_LSR9" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">/</Translation>
+      </Text>
+      <Text Id="__SingleUse_7NL9" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">/</Translation>
+      </Text>
+      <Text Id="__SingleUse_AXJD" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">Status:</Translation>
+      </Text>
+      <Text Id="__SingleUse_VQ1E" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">EMB</Translation>
+      </Text>
+      <Text Id="__SingleUse_SRIF" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">MOT</Translation>
+      </Text>
+      <Text Id="__SingleUse_8IWD" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">Status:</Translation>
+      </Text>
+      <Text Id="__SingleUse_YHRO" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">EMB</Translation>
+      </Text>
+      <Text Id="__SingleUse_AWTL" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">MOT</Translation>
+      </Text>
+      <Text Id="__SingleUse_22O7" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">Status:</Translation>
+      </Text>
+      <Text Id="__SingleUse_8VQE" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">MOT &lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_U63V" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">/</Translation>
+      </Text>
+      <Text Id="__SingleUse_9B02" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">EMB &lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_A1BV" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Remaining:&lt;value&gt; mins</Translation>
+      </Text>
+      <Text Id="__SingleUse_DL0O" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">Please wait</Translation>
+      </Text>
+      <Text Id="__SingleUse_LPLV" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Done</Translation>
+      </Text>
+      <Text Id="__SingleUse_KUIB" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">Stop</Translation>
+      </Text>
+      <Text Id="__SingleUse_D05Q" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Next</Translation>
+      </Text>
+      <Text Id="__SingleUse_9NJK" Alignment="Center" TypographyId="Medium">
+        <Translation Language="GB"> Current &#10;Position</Translation>
+      </Text>
+      <Text Id="__SingleUse_AT4V" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_U9H9" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_OKWG" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_KHTU" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_5J7J" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_GWN7" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_6HTP" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Confirm</Translation>
+      </Text>
+      <Text Id="__SingleUse_VXOU" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Set Origin</Translation>
+      </Text>
+      <Text Id="__SingleUse_XXD7" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Goto Origin</Translation>
+      </Text>
+      <Text Id="__SingleUse_Q0YN" Alignment="Left" TypographyId="Medium">
+        <Translation Language="GB">y(mm):</Translation>
+      </Text>
+      <Text Id="__SingleUse_JAPM" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_YSHU" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_ENA4" Alignment="Left" TypographyId="Medium">
+        <Translation Language="GB">x(mm):</Translation>
+      </Text>
+      <Text Id="__SingleUse_BU4I" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_MTOO" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_JFZM" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_ZSZT" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_U5RA" Alignment="Center" TypographyId="Medium">
+        <Translation Language="GB">Set &#10;Position</Translation>
+      </Text>
+      <Text Id="__SingleUse_9U8Y" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_54RW" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;%</Translation>
+      </Text>
+      <Text Id="__SingleUse_CNST" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_9O48" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;%</Translation>
+      </Text>
+      <Text Id="__SingleUse_5ZGF" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_EYH1" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_BWFH" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">4</Translation>
+      </Text>
+      <Text Id="__SingleUse_ET6I" Alignment="Left" TypographyId="Default_Bold">
+        <Translation Language="GB">Motor Setup</Translation>
+      </Text>
+      <Text Id="__SingleUse_N7IJ" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_9FW3" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_SSBH" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">   PGA:</Translation>
+      </Text>
+      <Text Id="__SingleUse_SB6S" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Done</Translation>
+      </Text>
+      <Text Id="__SingleUse_7IGC" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">   Bias:</Translation>
+      </Text>
+      <Text Id="__SingleUse_N9X8" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">   Coil:</Translation>
+      </Text>
+      <Text Id="__SingleUse_KG5S" Alignment="Left" TypographyId="Medium">
+        <Translation Language="GB">z(mm):</Translation>
+      </Text>
+      <Text Id="__SingleUse_02YZ" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Done</Translation>
+      </Text>
+      <Text Id="__SingleUse_V60S" Alignment="Left" TypographyId="Default_Bold">
+        <Translation Language="GB">System Setup</Translation>
+      </Text>
+      <Text Id="__SingleUse_46IZ" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">Scan</Translation>
+      </Text>
+      <Text Id="__SingleUse_FXU4" Alignment="Left" TypographyId="Default_Bold">
+        <Translation Language="GB">Scan Setup</Translation>
+      </Text>
+      <Text Id="__SingleUse_L3OT" Alignment="Left" TypographyId="Default_Bold">
+        <Translation Language="GB">System Setup</Translation>
+      </Text>
+      <Text Id="__SingleUse_WTEX" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">   PGA:</Translation>
+      </Text>
+      <Text Id="__SingleUse_SC25" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_JUY3" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">0.50</Translation>
+      </Text>
+      <Text Id="__SingleUse_FFFD" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">0.50</Translation>
+      </Text>
+      <Text Id="__SingleUse_G0CX" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_FQGH" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">110</Translation>
+      </Text>
+      <Text Id="__SingleUse_BFGU" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">10</Translation>
+      </Text>
+      <Text Id="__SingleUse_JTHN" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_MMJE" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_6OPY" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_17LO" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Confirm</Translation>
+      </Text>
+      <Text Id="__SingleUse_7LX4" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Reset</Translation>
+      </Text>
+      <Text Id="__SingleUse_JUX0" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Samples:&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_8MKH" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Coil Temp:&lt;value&gt;C</Translation>
+      </Text>
+      <Text Id="__SingleUse_9DR1" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Save</Translation>
+      </Text>
+      <Text Id="__SingleUse_DYRL" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Min:</Translation>
+      </Text>
+      <Text Id="__SingleUse_038S" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Pk-Pk:</Translation>
+      </Text>
+      <Text Id="__SingleUse_ACZT" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Max:</Translation>
+      </Text>
+      <Text Id="__SingleUse_0UZJ" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Coil:</Translation>
+      </Text>
+      <Text Id="__SingleUse_J6Y4" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">y:</Translation>
+      </Text>
+      <Text Id="__SingleUse_UUD5" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">x:</Translation>
+      </Text>
+      <Text Id="__SingleUse_5UGW" Alignment="Center" TypographyId="Default_Bold">
+        <Translation Language="GB">2D Scan</Translation>
+      </Text>
+      <Text Id="__SingleUse_115T" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_TTTR" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_6IQJ" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">3</Translation>
+      </Text>
+      <Text Id="__SingleUse_XDZV" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_S91A" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt; uT</Translation>
+      </Text>
+      <Text Id="__SingleUse_IQW0" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_MZ51" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_NQCF" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_NNAX" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_BZLV" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_GORG" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">FFT2=&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_07TQ" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_X1RR" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt; mA</Translation>
+      </Text>
+      <Text Id="__SingleUse_LXO3" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_2OHI" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB"> &lt;value&gt; mm</Translation>
+      </Text>
+      <Text Id="__SingleUse_Y3O8" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_DQOA" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB"> &lt;value&gt; mm</Translation>
+      </Text>
+      <Text Id="__SingleUse_GX3K" Alignment="Left" TypographyId="AHS_TEXT">
+        <Translation Language="GB">MZQT</Translation>
+      </Text>
+      <Text Id="__SingleUse_YH8A" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Coil:</Translation>
+      </Text>
+      <Text Id="__SingleUse_MO3T" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Coil:</Translation>
+      </Text>
+      <Text Id="__SingleUse_BHKN" Alignment="Left" TypographyId="Medium">
+        <Translation Language="GB">Step</Translation>
+      </Text>
+      <Text Id="__SingleUse_T3N5" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_U7PX" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_UPAR" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_SQVF" Alignment="Left" TypographyId="Medium">
+        <Translation Language="GB">Stop</Translation>
+      </Text>
+      <Text Id="__SingleUse_GXCR" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_Z0T9" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_4133" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_QQUI" Alignment="Left" TypographyId="Medium">
+        <Translation Language="GB">Start</Translation>
+      </Text>
+      <Text Id="__SingleUse_CNGI" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_66IE" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_KBR0" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_NN8M" Alignment="Left" TypographyId="Medium">
+        <Translation Language="GB">x(mm):</Translation>
+      </Text>
+      <Text Id="__SingleUse_QKFS" Alignment="Left" TypographyId="AHS_TEXT">
+        <Translation Language="GB">MZQT</Translation>
+      </Text>
+      <Text Id="__SingleUse_78EB" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_120E" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;%</Translation>
+      </Text>
+      <Text Id="__SingleUse_V3L3" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_SWV3" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;%</Translation>
+      </Text>
+      <Text Id="__SingleUse_GCLO" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_32BN" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_X02B" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">4</Translation>
+      </Text>
+      <Text Id="__SingleUse_A2WR" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_ML5A" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_F18Y" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Done</Translation>
+      </Text>
+      <Text Id="__SingleUse_0BJ3" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">   Bias:</Translation>
+      </Text>
+      <Text Id="__SingleUse_HN58" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">   Coil:</Translation>
+      </Text>
+      <Text Id="__SingleUse_87S5" Alignment="Left" TypographyId="Medium">
+        <Translation Language="GB">z(mm):</Translation>
+      </Text>
+      <Text Id="__SingleUse_PPT4" Alignment="Left" TypographyId="Medium">
+        <Translation Language="GB">y(mm):</Translation>
+      </Text>
+      <Text Id="__SingleUse_H4LK" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_J5RV" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_IBM8" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">   PGA</Translation>
+      </Text>
+      <Text Id="__SingleUse_FNCA" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">   Coil</Translation>
+      </Text>
+      <Text Id="__SingleUse_7AE0" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">   Bias</Translation>
+      </Text>
+      <Text Id="__SingleUse_BWDX" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Done</Translation>
+      </Text>
+      <Text Id="__SingleUse_50BK" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_9R7N" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_AXYG" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Off</Translation>
+      </Text>
+      <Text Id="__SingleUse_34MZ" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">   Bias</Translation>
+      </Text>
+      <Text Id="__SingleUse_G7VX" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Coil Temp:&lt;value&gt;C</Translation>
+      </Text>
+      <Text Id="__SingleUse_FHEA" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Thermistor:&lt;value&gt;mV</Translation>
+      </Text>
+      <Text Id="__SingleUse_3SV3" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Coil:</Translation>
+      </Text>
+      <Text Id="__SingleUse_VW6C" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">File</Translation>
+      </Text>
+      <Text Id="__SingleUse_Y0MJ" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">  &lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_WGWO" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">saved &lt;value&gt;.csv</Translation>
+      </Text>
+      <Text Id="__SingleUse_W8GM" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Save</Translation>
+      </Text>
+      <Text Id="__SingleUse_CALK" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;.csv</Translation>
+      </Text>
+      <Text Id="__SingleUse_6XEC" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">File Name</Translation>
+      </Text>
+      <Text Id="__SingleUse_GNQT" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">File Name</Translation>
+      </Text>
+      <Text Id="__SingleUse_JPFO" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Folder</Translation>
+      </Text>
+      <Text Id="__SingleUse_XUHJ" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Format</Translation>
+      </Text>
+      <Text Id="__SingleUse_7S5V" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Save</Translation>
+      </Text>
+      <Text Id="__SingleUse_RF5F" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Cancel</Translation>
+      </Text>
+      <Text Id="__SingleUse_37TV" Alignment="Center" TypographyId="Default_Bold">
+        <Translation Language="GB">CUI Data Save</Translation>
+      </Text>
+      <Text Id="__SingleUse_Z308" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">3</Translation>
+      </Text>
+      <Text Id="__SingleUse_N4AF" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">OK</Translation>
+      </Text>
+      <Text Id="__SingleUse_IVB4" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Cancel</Translation>
+      </Text>
+      <Text Id="__SingleUse_VB33" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Please Wait...</Translation>
+      </Text>
+      <Text Id="__SingleUse_XIHW" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Coil:</Translation>
+      </Text>
+      <Text Id="__SingleUse_LMEA" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Pk-Pk:</Translation>
+      </Text>
+      <Text Id="__SingleUse_2B8O" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Min:</Translation>
+      </Text>
+      <Text Id="__SingleUse_BCP2" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Max:</Translation>
+      </Text>
+      <Text Id="__SingleUse_QKP2" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Batt2:</Translation>
+      </Text>
+      <Text Id="__SingleUse_O9FR" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Batt1:</Translation>
+      </Text>
+      <Text Id="__SingleUse_S22E" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Coil:</Translation>
+      </Text>
+      <Text Id="__SingleUse_KC1G" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_2S9T" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt; mA</Translation>
+      </Text>
+      <Text Id="__SingleUse_QL9R" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_NNUQ" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB"> &lt;value&gt; %</Translation>
+      </Text>
+      <Text Id="__SingleUse_O0Y2" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_WWKF" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB"> &lt;value&gt; %</Translation>
+      </Text>
+      <Text Id="__SingleUse_L0ZH" Alignment="Left" TypographyId="AHS_TEXT">
+        <Translation Language="GB">AHS</Translation>
+      </Text>
+      <Text Id="__SingleUse_W9CG" Alignment="Left" TypographyId="AHS_TEXT">
+        <Translation Language="GB">AHS</Translation>
+      </Text>
+      <Text Id="__SingleUse_MVE3" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_OR26" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">I(rms)  =&lt;value&gt; mA</Translation>
+      </Text>
+      <Text Id="__SingleUse_PLY3" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_VBIC" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Vcoil    =&lt;value&gt; V</Translation>
+      </Text>
+      <Text Id="__SingleUse_RBX0" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_0VRE" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">rms  =&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_QUFH" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_42PL" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_6U0J" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">   PGA</Translation>
+      </Text>
+      <Text Id="__SingleUse_HU4S" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_X9PD" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;%</Translation>
+      </Text>
+      <Text Id="__SingleUse_LEYT" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_F6GP" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Vsen    =&lt;value&gt; V</Translation>
+      </Text>
+      <Text Id="__SingleUse_J7NS" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Done</Translation>
+      </Text>
+      <Text Id="__SingleUse_VNVE" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">   Coil</Translation>
+      </Text>
+      <Text Id="__SingleUse_H7D8" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_4AAK" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">FFT2=&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_OCLD" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">1</Translation>
+      </Text>
+      <Text Id="__SingleUse_2WWS" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_2OFG" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">PGA Gain</Translation>
+      </Text>
+      <Text Id="__SingleUse_N4FN" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">1</Translation>
+      </Text>
+      <Text Id="__SingleUse_WTSI" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_LL9I" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">PGA Gain</Translation>
+      </Text>
+      <Text Id="__SingleUse_K20L" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_25A6" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">SamplesTx=&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_WQT8" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_N3CV" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;%</Translation>
+      </Text>
+      <Text Id="__SingleUse_JFGE" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_WI0V" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Max  =&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_MASG" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_2WU7" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">SamplesTx=&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_MKX3" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_V0GB" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">SamplesRx=&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_8U0S" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_LAKB" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">pkpk =&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_MAFR" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_EJ2M" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Min   =&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_Q9E5" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Stop ADC</Translation>
+      </Text>
+      <Text Id="__SingleUse_XVA5" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Start ADC</Translation>
+      </Text>
+      <Text Id="__SingleUse_3NIF" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Send Data</Translation>
+      </Text>
+      <Text Id="__SingleUse_AB1G" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_9VG6" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">SamplesRx=&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_Y7C1" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_6R8Q" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_LBMW" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_D7Y7" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_GK6J" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_4UAV" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">Val:&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_67AS" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_YPQL" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">2</Translation>
+      </Text>
+      <Text Id="__SingleUse_ZQO5" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">Setup</Translation>
+      </Text>
+      <Text Id="__SingleUse_1RWX" Alignment="Center" TypographyId="Default_Bold">
+        <Translation Language="GB">Battery Line Scan</Translation>
+      </Text>
+      <Text Id="__SingleUse_1LDM" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Auto-Scale</Translation>
+      </Text>
+      <Text Id="__SingleUse_IS57" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_TFKA" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">1</Translation>
+      </Text>
+    </TextGroup>
+  </Texts>
+  <Typographies>
+    <Typography Id="Default" Font="verdana.ttf" Size="25" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="!”&quot;#*%&amp;()'$+-@_, .:;?/~±×÷•º`´{}©£€^®¥_=[]¡¢|\¿&gt;&lt;" WildcardCharacterRanges="a-z,A-Z,0-9" />
+    <Typography Id="Large" Font="verdana.ttf" Size="40" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="!”&quot;#*%&amp;()'$+-@_, .:;?/~±×÷•º`´{}©£€^®¥_=[]¡¢|\¿&gt;&lt;" WildcardCharacterRanges="a-z,A-Z,0-9" />
+    <Typography Id="Small" Font="arial.ttf" Size="15" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="!”&quot;#*%&amp;()'$+-@_, .:;?/~±×÷•º`´{}©£€^®¥_=[]¡¢|\¿&gt;&lt;" WildcardCharacterRanges="a-z,A-Z,0-9" />
+    <Typography Id="AHS_TEXT" Font="arial.ttf" Size="60" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Default_Bold" Font="verdanab.ttf" Size="40" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Display" Font="arial.ttf" Size="56" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="!”&quot;#*%&amp;()'$+-@_, .:;?/~±×÷•º`´{}©£€^®¥_=[]¡¢|\¿&gt;&lt;" WildcardCharacterRanges="a-z,A-Z,0-9" />
+    <Typography Id="Mode" Font="arial.ttf" Size="48" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Keyboard" Font="arial.ttf" Size="40" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="!”&quot;#*%&amp;()'$+-@_, .:;?/~±×÷•º`´{}©£€^®¥_=[]¡¢|\¿&gt;&lt;" WildcardCharacterRanges="a-z,A-Z,0-9" />
+    <Typography Id="Medium" Font="verdana.ttf" Size="30" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="!”&quot;#*%&amp;()'$+-@_, .:;?/~±×÷•º`´{}©£€^®¥_=[]¡¢|\¿&gt;&lt;" WildcardCharacterRanges="a-z,A-Z,0-9" />
+  </Typographies>
+</TextDatabase>

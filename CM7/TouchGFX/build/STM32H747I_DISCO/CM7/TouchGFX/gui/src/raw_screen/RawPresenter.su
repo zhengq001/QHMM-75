@@ -1,0 +1,18 @@
+ModelListener.hpp:25:18:virtual void ModelListener::FFTDataPacketReceived(FFTfloatdata*)	0	static
+ModelListener.hpp:28:18:virtual void ModelListener::SD_FileNamesReceived(FilenamesStruct*)	0	static
+RawPresenter.hpp:28:13:RawPresenter::~RawPresenter()	0	static
+TypedText.hpp:65:13:touchgfx::TypedText::~TypedText()	0	static
+RawPresenter.cpp:10:6:virtual void RawPresenter::activate()	0	static
+RawPresenter.cpp:22:6:virtual void RawPresenter::ADCPacketRecieved(float*)	0	static
+RawPresenter.cpp:27:6:virtual void RawPresenter::DataRecieved(float*)	0	static
+RawPresenter.cpp:32:6:virtual void RawPresenter::BytesDataRecieved(uint8_t*)	0	static
+RawPresenter.cpp:37:6:virtual void RawPresenter::ADCDataPacketReceived(ADCfloatdata*)	0	static
+RawPresenter.cpp:42:6:virtual void RawPresenter::CoilDataPacketReceived(CoilDriverdata*)	0	static
+RawPresenter.cpp:47:6:virtual void RawPresenter::endoderDataReceived(uint8_t)	0	static
+RawPresenter.cpp:54:6:virtual void RawPresenter::setKeyboardEnt(uint8_t)	0	static
+RawPresenter.hpp:28:13:virtual RawPresenter::~RawPresenter()	8	static
+TypedText.hpp:65:13:virtual touchgfx::TypedText::~TypedText()	8	static
+RawPresenter.cpp:61:6:virtual void RawPresenter::SendData(uint8_t, uint8_t)	0	static
+RawPresenter.hpp:28:13:virtual void* RawPresenter::_ZThn4_N12RawPresenterD1Ev()	0	static
+RawPresenter.cpp:4:1:RawPresenter::RawPresenter(RawView&)	8	static
+RawPresenter.cpp:64:1:cpp)	0	static

@@ -1,0 +1,17 @@
+previousX
+positionX
+sendX
+tempValueX
+previousY
+positionY
+sendY
+tempValueY
+previousZ
+positionZ
+sendZ
+tempValueZ
+motTimerValue
+timerValue
+timeOutValue
+embCommandSent
+numPointsX

@@ -1,0 +1,38 @@
+Screen.hpp:104:18:virtual void touchgfx::Screen::afterTransition()	0	static
+Screen.hpp:144:18:virtual void touchgfx::Screen::handleTickEvent()	0	static
+Screen.hpp:154:18:virtual void touchgfx::Screen::handleKeyEvent(uint8_t)	0	static
+TypedText.hpp:65:13:touchgfx::TypedText::~TypedText()	0	static
+RawViewBase.hpp:38:18:virtual void RawViewBase::container2Clicked(int8_t)	0	static
+RawViewBase.hpp:43:18:virtual void RawViewBase::container3cliked(int8_t)	0	static
+RawViewBase.hpp:48:18:virtual void RawViewBase::container4Clicked(int8_t)	0	static
+RawViewBase.hpp:57:18:virtual void RawViewBase::ScreenNumber()	0	static
+RawView.cpp:72:6:virtual void RawView::tearDownScreen()	0	static
+RawView.cpp:907:6:virtual void RawView::SendData()	0	static
+RawView.cpp:964:6:virtual void RawView::DataRecieved(float*)	0	static
+RawView.cpp:1075:6:virtual void RawView::setKeyboardEnt(uint8_t)	0	static
+RawView.cpp:794:6:virtual void RawView::updateEncData(uint8_t)	16	static
+RawView.cpp:804:6:virtual void RawView::upButtonClicked()	16	static
+RawView.cpp:845:6:virtual void RawView::downButtonClicked()	16	static
+RawView.cpp:915:6:virtual void RawView::BytesDataRecieved(uint8_t*)	8	static
+RawView.cpp:936:6:virtual void RawView::ADCPacketRecieved(float*)	16	static
+RawView.cpp:1069:6:virtual void RawView::getBuffer()	8	static
+RawView.cpp:901:6:virtual void RawView::ChangeScreen()	8	static
+TypedText.hpp:65:13:virtual touchgfx::TypedText::~TypedText()	8	static
+RawView.hpp:12:13:RawView::~RawView()	8	static
+RawView.hpp:12:13:virtual RawView::~RawView()	8	static
+RawView.cpp:1017:6:virtual void RawView::updateADCData(ADCfloatdata*)	48	static
+RawView.cpp:1050:6:virtual void RawView::updateCoilDriverData(CoilDriverdata*)	32	static
+Bitmap.hpp:146:14:touchgfx::BitmapId touchgfx::Bitmap::getId() const	8	static
+RawView.cpp:479:6:virtual void RawView::coilOff()	24	static
+Drawable.hpp:343:10:void touchgfx::Drawable::setXY(int16_t, int16_t)	16	static
+Drawable.hpp:233:10:void touchgfx::Drawable::setPosition(int16_t, int16_t, int16_t, int16_t)	16	static
+RawView.cpp:77:6:virtual void RawView::updateSettings()	40	static
+RawView.cpp:128:6:virtual void RawView::coilSettings()	40	static
+RawView.cpp:183:6:virtual void RawView::biasSettings()	40	static
+RawView.cpp:231:6:virtual void RawView::PGASettings()	32	static
+RawView.cpp:35:1:RawView::RawView()	8	static
+cmath:415:5:constexpr typename __gnu_cxx::__promote_2<_Tp, _Up>::__type std::pow(_Tp, _Up) [with _Tp = int; _Up = int]	16	static
+RawView.cpp:279:6:virtual void RawView::doneSettings()	80	static
+RawView.cpp:506:6:virtual void RawView::container1Clicked(int8_t)	72	static
+RawView.cpp:1080:1:cpp)	0	static
+RawView.cpp:40:6:virtual void RawView::setupScreen()	24	static

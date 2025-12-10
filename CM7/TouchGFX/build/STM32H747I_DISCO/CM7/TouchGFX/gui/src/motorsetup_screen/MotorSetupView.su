@@ -1,0 +1,15 @@
+Screen.hpp:104:18:virtual void touchgfx::Screen::afterTransition()	0	static
+Screen.hpp:144:18:virtual void touchgfx::Screen::handleTickEvent()	0	static
+Screen.hpp:154:18:virtual void touchgfx::Screen::handleKeyEvent(uint8_t)	0	static
+MotorSetupViewBase.hpp:31:18:virtual void MotorSetupViewBase::ScreenNumber()	0	static
+MotorSetupViewBase.hpp:35:18:virtual void MotorSetupViewBase::updateSettings()	0	static
+MotorSetupViewBase.hpp:39:18:virtual void MotorSetupViewBase::downButtonClicked()	0	static
+MotorSetupViewBase.hpp:43:18:virtual void MotorSetupViewBase::coilSettings()	0	static
+MotorSetupViewBase.hpp:47:18:virtual void MotorSetupViewBase::biasSettings()	0	static
+MotorSetupViewBase.hpp:51:18:virtual void MotorSetupViewBase::doneSettings()	0	static
+MotorSetupViewBase.hpp:55:18:virtual void MotorSetupViewBase::coilOff()	0	static
+MotorSetupView.cpp:13:6:virtual void MotorSetupView::tearDownScreen()	0	static
+MotorSetupView.hpp:11:13:MotorSetupView::~MotorSetupView()	8	static
+MotorSetupView.hpp:11:13:virtual MotorSetupView::~MotorSetupView()	8	static
+MotorSetupView.cpp:3:1:MotorSetupView::MotorSetupView()	8	static
+MotorSetupView.cpp:8:6:virtual void MotorSetupView::setupScreen()	0	static

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="org.eclipse.ui.texteditor.FindReplaceDialog">
+		<item key="selection" value="numPoints"/>
+		<item key="wrap" value="true"/>
+		<item key="casesensitive" value="false"/>
+		<item key="wholeword" value="false"/>
+		<item key="incremental" value="false"/>
+		<item key="isRegEx" value="false"/>
+		<list key="findhistory">
+			<item value="numPoints"/>
+			<item value="init"/>
+			<item value="[7]"/>
+			<item value="[7["/>
+			<item value="stm"/>
+			<item value="break;"/>
+			<item value="HAL_UART_Transmit(&amp;huart8"/>
+			<item value="htim3"/>
+			<item value="timeOutValue"/>
+			<item value="tim3"/>
+			<item value="embCommandSent"/>
+			<item value="commandSentX"/>
+			<item value="positionX"/>
+			<item value="tempValue!"/>
+			<item value="coil"/>
+		</list>
+		<list key="replacehistory">
+			<item value="htim4"/>
+			<item value=".4f"/>
+			<item value="0.0625"/>
+			<item value="(pixelOffset/2)"/>
+			<item value="pixelOffset/2"/>
+			<item value="initial_offset_MAX = (pixel_x_size * 4) * ((pointsX + ((pixelOffset)-1)));"/>
+			<item value="initial_offset_MAX = (pixel_x_size * 4) * ((pointsX - ((pixelOffset)-1)));"/>
+			<item value="((pixelOffset)-1)));"/>
+			<item value="(2*(pixelOffset)-1)));"/>
+			<item value="(2*(pixelOffset)+1)));"/>
+			<item value="(2*(pixelOffset-1)+1)));"/>
+			<item value="(2*(pixelOffset-1))));"/>
+			<item value="(2*(pixelOffset))));"/>
+			<item value="(2*(pixelOffset+1))))"/>
+			<item value="if(scanComplete==1) resetComplete=10, scanComplete=0;"/>
+		</list>
+	</section>
+	<section name="org.eclipse.ui.texteditor.FindReplaceDialog_dialogBounds">
+		<item key="DIALOG_X_ORIGIN" value="1387"/>
+		<item key="DIALOG_Y_ORIGIN" value="532"/>
+		<item key="DIALOG_WIDTH" value="414"/>
+		<item key="DIALOG_HEIGHT" value="478"/>
+		<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-15|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+	</section>
+</section>

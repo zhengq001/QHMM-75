@@ -1,0 +1,23 @@
+Screen.hpp:104:18:virtual void touchgfx::Screen::afterTransition()	0	static
+Screen.hpp:144:18:virtual void touchgfx::Screen::handleTickEvent()	0	static
+Screen.hpp:154:18:virtual void touchgfx::Screen::handleKeyEvent(uint8_t)	0	static
+LineScanView.cpp:105:6:virtual void LineScanView::tearDownScreen()	0	static
+LineScanView.cpp:110:6:virtual void LineScanView::ScreenNumber()	0	static
+LineScanView.cpp:115:6:virtual void LineScanView::DataRecieved(float*)	0	static
+LineScanView.cpp:257:6:virtual void LineScanView::SendData()	0	static
+LineScanView.cpp:262:6:virtual void LineScanView::StartScan()	0	static
+LineScanView.cpp:267:6:virtual void LineScanView::StopScan()	0	static
+LineScanView.cpp:245:6:virtual void LineScanView::sendDataToPresenter()	12	static
+LineScanView.cpp:272:6:virtual void LineScanView::ChangeScreen()	8	static
+LineScanView.hpp:11:13:LineScanView::~LineScanView()	8	static
+LineScanView.hpp:11:13:virtual LineScanView::~LineScanView()	8	static
+Unicode.hpp:404:25:static touchgfx::Unicode::UnicodeChar* touchgfx::Unicode::snprintfFloat(touchgfx::Unicode::UnicodeChar*, uint16_t, const char*, float)	16	static
+AbstractDataGraph.hpp:515:18:virtual void touchgfx::AbstractDataGraph::setGraphRangeY(float, float)	0	static
+LineScanView.cpp:33:1:LineScanView::LineScanView()	8	static
+LineScanView.cpp:38:6:virtual void LineScanView::setupScreen()	40	static
+LineScanView.cpp:134:6:virtual void LineScanView::BytesDataRecieved(uint8_t*)	8	static
+LineScanView.cpp:155:6:virtual void LineScanView::ADCPacketRecieved(float*)	48	static
+LineScanView.cpp:278:6:virtual void LineScanView::PGAup()	16	static
+LineScanView.cpp:295:6:virtual void LineScanView::PGAdown()	16	static
+LineScanView.cpp:316:6:virtual void LineScanView::updateFFTData(FFTfloatdata*)	40	static
+LineScanView.cpp:362:6:virtual void LineScanView::updateCoilDriverData(CoilDriverdata*)	80	static

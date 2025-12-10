@@ -1,0 +1,6277 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "Raw",
+        "CanvasBufferSize": 12000,
+        "Components": [
+          {
+            "Type": "TextArea",
+            "Name": "coilSettingsTemp",
+            "X": 20,
+            "Y": 435,
+            "Width": 116,
+            "Height": 30,
+            "Visible": false,
+            "TextId": "__SingleUse_J5RV",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_H4LK",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "PGASetup",
+            "Y": 160,
+            "Width": 240,
+            "Height": 50,
+            "Visible": false,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_IBM8",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "coilSetup",
+            "Y": -2,
+            "Width": 240,
+            "Height": 50,
+            "Visible": false,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_FNCA",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "biasSetup",
+            "Y": 80,
+            "Width": 240,
+            "Height": 50,
+            "Visible": false,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_7AE0",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "doneSetup",
+            "Y": 430,
+            "Width": 240,
+            "Height": 50,
+            "Visible": false,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_BWDX",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "settingsTemp",
+            "X": 20,
+            "Y": 435,
+            "Width": 116,
+            "Height": 30,
+            "Visible": false,
+            "TextId": "__SingleUse_9R7N",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_50BK",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "INACoilDriverCurrent",
+            "X": 179,
+            "Y": 6,
+            "Width": 269,
+            "Height": 30,
+            "TextId": "__SingleUse_OR26",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_MVE3",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "INACoilCurrent",
+            "X": 183,
+            "Y": 36,
+            "Width": 269,
+            "Height": 30,
+            "TextId": "__SingleUse_VBIC",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_PLY3",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "rmsVal0",
+            "X": 20,
+            "Y": 220,
+            "Width": 303,
+            "Height": 30,
+            "TextId": "__SingleUse_0VRE",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_RBX0",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "INASensorCurrent",
+            "X": 181,
+            "Y": 66,
+            "Width": 269,
+            "Height": 30,
+            "TextId": "__SingleUse_F6GP",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_LEYT",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "Button",
+            "Name": "gainUp",
+            "X": 435,
+            "Y": 557,
+            "Width": 48,
+            "Height": 48,
+            "Pressed": "__generated\\icon_theme_images_action_arrow_circle_up_48_48_FF0000.svg.png",
+            "Released": "__generated\\icon_theme_images_action_arrow_circle_up_48_48_FFFFFF.svg.png"
+          },
+          {
+            "Type": "DynamicGraph",
+            "Name": "dynamicGraph1",
+            "X": 252,
+            "Y": 100,
+            "Width": 493,
+            "Height": 311,
+            "DataSeed": 1809301585,
+            "NumberOfValues": 128,
+            "MaxY": 3300.0,
+            "Precision": "1",
+            "LastIndex": 127,
+            "XAxisScale": 1.0,
+            "InsertRandomValues": true,
+            "PaddingTop": 25,
+            "GraphType": "GraphWrapClear",
+            "GraphDrawers": [
+              {
+                "Type": "LineDrawer",
+                "LineWidth": 3,
+                "FileNameImage": "",
+                "Color": {
+                  "Red": 255
+                }
+              }
+            ]
+          },
+          {
+            "Type": "TextArea",
+            "Name": "gainSetting",
+            "X": 483,
+            "Y": 566,
+            "Width": 58,
+            "Height": 28,
+            "TextId": "__SingleUse_2WWS",
+            "TextRotation": "0",
+            "Color": {
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_OCLD",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "Button",
+            "Name": "gainDown",
+            "X": 541,
+            "Y": 557,
+            "Width": 48,
+            "Height": 48,
+            "Pressed": "__generated\\icon_theme_images_action_arrow_circle_up_48_48_FF0000.svg.png",
+            "Released": "__generated\\icon_theme_images_action_arrow_circle_down_48_48_FFFFFF.svg.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea4",
+            "X": 450,
+            "Y": 526,
+            "Width": 117,
+            "Height": 30,
+            "TextId": "__SingleUse_2OFG",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "MaxVal",
+            "X": 15,
+            "Y": 320,
+            "Width": 303,
+            "Height": 30,
+            "TextId": "__SingleUse_WI0V",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_JFGE",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "sampleSent",
+            "X": 22,
+            "Y": 546,
+            "Width": 303,
+            "Height": 30,
+            "TextId": "__SingleUse_2WU7",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_MASG",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "sampleRec",
+            "X": 20,
+            "Y": 574,
+            "Width": 303,
+            "Height": 30,
+            "TextId": "__SingleUse_V0GB",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_MKX3",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "pkpkVal",
+            "X": 20,
+            "Y": 380,
+            "Width": 303,
+            "Height": 30,
+            "TextId": "__SingleUse_LAKB",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_8U0S",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "MinVal",
+            "X": 20,
+            "Y": 350,
+            "Width": 303,
+            "Height": 30,
+            "TextId": "__SingleUse_EJ2M",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_MAFR",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3",
+            "X": 472,
+            "Y": -3,
+            "Width": 117,
+            "Height": 48,
+            "TextId": "__SingleUse_ZQO5",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "ScreenSelect",
+            "X": 690,
+            "Width": 110,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_action.png",
+            "TextId": "__SingleUse_TFKA",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\tiny_round_action.json"
+          },
+          {
+            "Type": "CustomContainerInstance",
+            "Name": "settingsRawContainer",
+            "Width": 240,
+            "Height": 480,
+            "Visible": false,
+            "CustomContainerDefinitionName": "SettingsContainer"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "PGASet",
+            "X": 108,
+            "Y": 66,
+            "Width": 303,
+            "Height": 30,
+            "TextId": "__SingleUse_42PL",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_QUFH",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "coilSet",
+            "X": 108,
+            "Y": 6,
+            "Width": 116,
+            "Height": 30,
+            "TextId": "__SingleUse_X9PD",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_HU4S",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "biasSet",
+            "X": 108,
+            "Y": 35,
+            "Width": 303,
+            "Height": 30,
+            "TextId": "__SingleUse_N3CV",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_WQT8",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "Button",
+            "Name": "settingsClicked",
+            "Width": 100,
+            "Height": 100,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_icon_rounded_small_fill_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_icon_rounded_small_fill_normal.png",
+            "Preset": "alternate_theme\\presets\\button\\icon\\rounded\\small_fill_normal.json"
+          },
+          {
+            "Type": "Image",
+            "Name": "settingsImage",
+            "Width": 100,
+            "Height": 100,
+            "RelativeFilename": "__generated\\icon_theme_images_action_settings_100_100_FFFFFF.svg.png"
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "upButton",
+            "Y": 104,
+            "Width": 100,
+            "Height": 100,
+            "Visible": false,
+            "Pressed": "__generated\\icon_theme_images_navigation_arrow_upward_100_100_FFFFFF.svg.png",
+            "Released": "__generated\\icon_theme_images_navigation_arrow_upward_100_100_00FF00.svg.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 95,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "downButton",
+            "X": 110,
+            "Y": 104,
+            "Width": 100,
+            "Height": 100,
+            "Visible": false,
+            "Pressed": "__generated\\icon_theme_images_navigation_arrow_downward_100_100_FFFFFF.svg.png",
+            "Released": "__generated\\icon_theme_images_navigation_arrow_downward_100_100_FF0000.svg.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 95,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "X": 729,
+            "Y": 409,
+            "Width": 71,
+            "Height": 70,
+            "RelativeFilename": "Hall.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea5",
+            "X": 590,
+            "Y": 405,
+            "Width": 123,
+            "Height": 64,
+            "TextId": "__SingleUse_W9CG",
+            "TextRotation": "0",
+            "Color": {
+              "Green": 176,
+              "Blue": 80
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "off",
+            "X": 33,
+            "Y": 225,
+            "Width": 170,
+            "Height": 60,
+            "Visible": false,
+            "Pressed": "__generated\\alternate_theme_images_widgets_togglebutton_large_rounded_text_off_normal.png",
+            "Released": "__generated\\alternate_theme_images_widgets_togglebutton_large_rounded_text_on_action.png"
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction2",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "ScreenSelect"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "ScreenNumber"
+            }
+          },
+          {
+            "InteractionName": "ScreenChange",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "ScreenSelect"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "LineScan"
+            }
+          },
+          {
+            "InteractionName": "PGAup",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "gainUp"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "PGAup"
+            }
+          },
+          {
+            "InteractionName": "PGAdown",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "gainDown"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "PGAdown"
+            }
+          },
+          {
+            "InteractionName": "Interaction3",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "settingsClicked"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "updateSettings"
+            }
+          },
+          {
+            "InteractionName": "Interaction4",
+            "Trigger": {
+              "Type": "TriggerCustom",
+              "TriggerCustomTypeName": "SettingsContainer trigger1 happens",
+              "TriggerComponent": "settingsRawContainer"
+            },
+            "Action": {
+              "Type": "ActionCustom2",
+              "ActionCustomTypeName": "Call Raw container1Clicked",
+              "ParameterValue": "value",
+              "ActionComponent": "Raw"
+            }
+          },
+          {
+            "InteractionName": "Interaction5",
+            "Trigger": {
+              "Type": "TriggerCustom",
+              "TriggerCustomTypeName": "SettingsContainer trigger1 happens",
+              "TriggerComponent": "settingsRawContainer"
+            },
+            "Action": {
+              "Type": "ActionCustom2",
+              "ActionCustomTypeName": "Call Raw container2Clicked",
+              "ParameterValue": "value",
+              "ActionComponent": "Raw"
+            }
+          },
+          {
+            "InteractionName": "Interaction6",
+            "Trigger": {
+              "Type": "TriggerCustom",
+              "TriggerCustomTypeName": "SettingsContainer trigger1 happens",
+              "TriggerComponent": "settingsRawContainer"
+            },
+            "Action": {
+              "Type": "ActionCustom2",
+              "ActionCustomTypeName": "Call Raw container3cliked",
+              "ParameterValue": "value",
+              "ActionComponent": "Raw"
+            }
+          },
+          {
+            "InteractionName": "Interaction7",
+            "Trigger": {
+              "Type": "TriggerCustom",
+              "TriggerCustomTypeName": "SettingsContainer trigger1 happens",
+              "TriggerComponent": "settingsRawContainer"
+            },
+            "Action": {
+              "Type": "ActionCustom2",
+              "ActionCustomTypeName": "Call Raw container4Clicked",
+              "ParameterValue": "value",
+              "ActionComponent": "Raw"
+            }
+          },
+          {
+            "InteractionName": "Interaction8",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "upButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "upButtonClicked"
+            }
+          },
+          {
+            "InteractionName": "Interaction9",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "downButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "downButtonClicked"
+            }
+          },
+          {
+            "InteractionName": "coilSettings",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "coilSetup"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "coilSettings"
+            }
+          },
+          {
+            "InteractionName": "Interaction10",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "biasSetup"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "biasSettings"
+            }
+          },
+          {
+            "InteractionName": "Interaction11",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "PGASetup"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "PGASettings"
+            }
+          },
+          {
+            "InteractionName": "Interaction12",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "doneSetup"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "doneSettings"
+            }
+          },
+          {
+            "InteractionName": "coilOff",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "off"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "coilOff"
+            }
+          }
+        ],
+        "CustomActions": [
+          {
+            "Name": "container1Clicked",
+            "Description": "coilClicked",
+            "HasValue": true,
+            "ValueType": "int8_t"
+          },
+          {
+            "Name": "container2Clicked",
+            "Description": "biasClicked",
+            "HasValue": true,
+            "ValueType": "int8_t"
+          },
+          {
+            "Name": "container3cliked",
+            "Description": "PGAClicked",
+            "HasValue": true,
+            "ValueType": "int8_t"
+          },
+          {
+            "Name": "container4Clicked",
+            "HasValue": true,
+            "ValueType": "int8_t"
+          }
+        ]
+      },
+      {
+        "Name": "LineScan",
+        "CanvasBufferSize": 12000,
+        "Components": [
+          {
+            "Type": "DynamicGraph",
+            "Name": "dynamicGraph1",
+            "X": 270,
+            "Y": 63,
+            "Width": 520,
+            "Height": 319,
+            "DataSeed": 1809301585,
+            "NumberOfValues": 128,
+            "MaxY": 40.0,
+            "MinY": -5.0,
+            "Precision": "0.01",
+            "LastIndex": 127,
+            "XAxisScale": 1.0,
+            "GraphType": "GraphScroll",
+            "GraphDrawers": [
+              {
+                "Type": "LineDrawer",
+                "LineWidth": 3,
+                "FileNameImage": "",
+                "Color": {
+                  "Red": 20,
+                  "Green": 151,
+                  "Blue": 197
+                }
+              }
+            ]
+          },
+          {
+            "Type": "Box",
+            "Name": "box2wait",
+            "X": 395,
+            "Y": 229,
+            "Width": 266,
+            "Height": 53,
+            "Color": {
+              "Red": 143,
+              "Green": 143,
+              "Blue": 143
+            },
+            "Alpha": 200
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Waitmsg",
+            "X": 261,
+            "Y": 239,
+            "Width": 539,
+            "Height": 35,
+            "TextId": "__SingleUse_VB33",
+            "TextRotation": "0"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea6_2",
+            "X": 51,
+            "Y": 92,
+            "Width": 57,
+            "Height": 30,
+            "TextId": "__SingleUse_XIHW",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "Box",
+            "Name": "box1",
+            "Y": -1,
+            "Width": 261,
+            "Height": 480,
+            "Color": {
+              "Red": 92,
+              "Green": 91,
+              "Blue": 91
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea6_3",
+            "X": 16,
+            "Y": 92,
+            "Width": 57,
+            "Height": 30,
+            "TextId": "__SingleUse_3SV3",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "X": 729,
+            "Y": 409,
+            "Width": 71,
+            "Height": 70,
+            "RelativeFilename": "Hall.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea5",
+            "X": 590,
+            "Y": 405,
+            "Width": 123,
+            "Height": 64,
+            "TextId": "__SingleUse_L0ZH",
+            "TextRotation": "0",
+            "Color": {
+              "Green": 176,
+              "Blue": 80
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "INACoilCurrent",
+            "X": 87,
+            "Y": 126,
+            "Width": 269,
+            "Height": 30,
+            "TextId": "__SingleUse_NNUQ",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_QL9R",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "INASensorCurrent",
+            "X": 87,
+            "Y": 158,
+            "Width": 269,
+            "Height": 30,
+            "TextId": "__SingleUse_WWKF",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_O0Y2",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "INACoilDriverCurrent",
+            "X": 95,
+            "Y": 92,
+            "Width": 260,
+            "Height": 36,
+            "TextId": "__SingleUse_2S9T",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_KC1G",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "sampleSent",
+            "X": 22,
+            "Y": 569,
+            "Width": 303,
+            "Height": 30,
+            "TextId": "__SingleUse_25A6",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_K20L",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "Button",
+            "Name": "gainUp",
+            "X": 435,
+            "Y": 536,
+            "Width": 48,
+            "Height": 48,
+            "Pressed": "__generated\\icon_theme_images_action_arrow_circle_up_48_48_FF0000.svg.png",
+            "Released": "__generated\\icon_theme_images_action_arrow_circle_up_48_48_FFFFFF.svg.png"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "SendStop",
+            "X": 541,
+            "Y": 557,
+            "Width": 240,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_Q9E5",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "Box",
+            "Name": "box2",
+            "Y": 214,
+            "Width": 261,
+            "Height": 81,
+            "Color": {
+              "Red": 143,
+              "Green": 143,
+              "Blue": 143
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "FFTVal1",
+            "X": -121,
+            "Y": -131,
+            "Width": 303,
+            "Height": 30,
+            "TextId": "__SingleUse_4AAK",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_H7D8",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "MaxVal",
+            "X": 100,
+            "Y": 320,
+            "Width": 303,
+            "Height": 30,
+            "TextId": "__SingleUse_6R8Q",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_Y7C1",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "sampleRec",
+            "X": 20,
+            "Y": 597,
+            "Width": 303,
+            "Height": 30,
+            "TextId": "__SingleUse_9VG6",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_AB1G",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "pkpkVal",
+            "X": 100,
+            "Y": 381,
+            "Width": 303,
+            "Height": 30,
+            "TextId": "__SingleUse_D7Y7",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_LBMW",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "FFTVal0",
+            "X": 16,
+            "Y": 229,
+            "Width": 307,
+            "Height": 45,
+            "TextId": "__SingleUse_4UAV",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_GK6J",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "gainSetting",
+            "X": 483,
+            "Y": 487,
+            "Width": 58,
+            "Height": 28,
+            "TextId": "__SingleUse_WTSI",
+            "TextRotation": "0",
+            "Color": {
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_N4FN",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "ScreenSelect",
+            "X": 8,
+            "Y": 13,
+            "Width": 110,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_action.png",
+            "TextId": "__SingleUse_YPQL",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\tiny_round_action.json"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "MinVal",
+            "X": 100,
+            "Y": 350,
+            "Width": 303,
+            "Height": 30,
+            "TextId": "__SingleUse_IS57",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_67AS",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "toggleButton3",
+            "X": 616,
+            "Y": 498,
+            "Width": 138,
+            "Height": 50,
+            "Pressed": "__generated\\clay_theme_images_widgets_togglebutton_medium_round_text_off_normal.png",
+            "Released": "__generated\\alternate_theme_images_widgets_togglebutton_medium_round_text_on_action.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea2",
+            "X": 462,
+            "Y": 509,
+            "Width": 136,
+            "Height": 30,
+            "TextId": "__SingleUse_1LDM",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3",
+            "X": 261,
+            "Y": -1,
+            "Width": 539,
+            "Height": 48,
+            "TextId": "__SingleUse_1RWX",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 20,
+              "Green": 151,
+              "Blue": 197
+            }
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "DataSend",
+            "X": 30,
+            "Y": 501,
+            "Width": 240,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_3NIF",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "SendStart",
+            "X": 280,
+            "Y": 557,
+            "Width": 240,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_XVA5",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Batt1",
+            "X": 16,
+            "Y": 126,
+            "Width": 79,
+            "Height": 30,
+            "TextId": "__SingleUse_O9FR",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Batt2",
+            "X": 16,
+            "Y": 158,
+            "Width": 79,
+            "Height": 30,
+            "TextId": "__SingleUse_QKP2",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "Button",
+            "Name": "gainDown",
+            "X": 541,
+            "Y": 536,
+            "Width": 48,
+            "Height": 48,
+            "Pressed": "__generated\\icon_theme_images_action_arrow_circle_up_48_48_FF0000.svg.png",
+            "Released": "__generated\\icon_theme_images_action_arrow_circle_down_48_48_FFFFFF.svg.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea4",
+            "X": 450,
+            "Y": 505,
+            "Width": 117,
+            "Height": 30,
+            "TextId": "__SingleUse_LL9I",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea6",
+            "X": 16,
+            "Y": 92,
+            "Width": 57,
+            "Height": 30,
+            "TextId": "__SingleUse_S22E",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Max",
+            "X": 18,
+            "Y": 320,
+            "Width": 62,
+            "Height": 30,
+            "TextId": "__SingleUse_BCP2",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea6_1",
+            "X": 18,
+            "Y": 380,
+            "Width": 81,
+            "Height": 30,
+            "TextId": "__SingleUse_LMEA",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Min",
+            "X": 18,
+            "Y": 350,
+            "Width": 55,
+            "Height": 30,
+            "TextId": "__SingleUse_2B8O",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "SaveButton",
+            "X": 270,
+            "Y": 419,
+            "Width": 110,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_action.png",
+            "TextId": "__SingleUse_W8GM",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\tiny_round_action.json"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "TempCoil",
+            "X": 2,
+            "Y": 419,
+            "Width": 259,
+            "Height": 28,
+            "TextId": "__SingleUse_G7VX",
+            "TextRotation": "0",
+            "Color": {
+              "Green": 255
+            },
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "TempDri",
+            "X": 2,
+            "Y": 447,
+            "Width": 259,
+            "Height": 33,
+            "TextId": "__SingleUse_FHEA",
+            "TextRotation": "0",
+            "Color": {
+              "Green": 255
+            },
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "ScreenChange",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "ScreenSelect"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "TwoDScan"
+            }
+          },
+          {
+            "InteractionName": "Interaction3",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "DataSend"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "SendData"
+            }
+          },
+          {
+            "InteractionName": "Interaction4",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "SendStart"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "StartScan"
+            }
+          },
+          {
+            "InteractionName": "Interaction5",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "SendStop"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "StopScan"
+            }
+          },
+          {
+            "InteractionName": "Interaction6",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "gainUp"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "PGAup"
+            }
+          },
+          {
+            "InteractionName": "Interaction7",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "gainDown"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "PGAdown"
+            }
+          },
+          {
+            "InteractionName": "Interaction8",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "SaveButton"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "SD_Card"
+            }
+          },
+          {
+            "InteractionName": "Interaction9",
+            "Trigger": {
+              "Type": "TriggerInteractionCompleted",
+              "InteractionToTriggerOn": "Interaction8"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "sendDataToPresenter"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "TwoDScan",
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "background",
+            "X": 261,
+            "Width": 539,
+            "Height": 480
+          },
+          {
+            "Type": "Box",
+            "Name": "warningBox",
+            "X": 389,
+            "Y": 221,
+            "Width": 285,
+            "Height": 61,
+            "Visible": false,
+            "Color": {
+              "Red": 143,
+              "Green": 143,
+              "Blue": 143
+            },
+            "Alpha": 200
+          },
+          {
+            "Type": "TextArea",
+            "Name": "warningMsg",
+            "X": 261,
+            "Y": 221,
+            "Width": 539,
+            "Height": 61,
+            "Visible": false,
+            "TextId": "__SingleUse_4K5L",
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "PleaseWaitButton",
+            "X": 409,
+            "Y": 420,
+            "Width": 240,
+            "Height": 50,
+            "Visible": false,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_round_disabled.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_round_action.png",
+            "TextId": "__SingleUse_DL0O",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "StopScanButton",
+            "X": 409,
+            "Y": 420,
+            "Width": 240,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_round_disabled.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_round_action.png",
+            "TextId": "__SingleUse_KUIB",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "ScanButton",
+            "X": 409,
+            "Y": 420,
+            "Width": 240,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_round_disabled.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_round_action.png",
+            "TextId": "__SingleUse_46IZ",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea6_2",
+            "X": 51,
+            "Y": 92,
+            "Width": 57,
+            "Height": 30,
+            "TextId": "__SingleUse_MO3T",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "Box",
+            "Name": "box1",
+            "Y": -1,
+            "Width": 261,
+            "Height": 480,
+            "Color": {
+              "Red": 92,
+              "Green": 91,
+              "Blue": 91
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea6_3",
+            "Y": -56,
+            "Width": 57,
+            "Height": 30,
+            "TextId": "__SingleUse_YH8A",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "X": 729,
+            "Y": 409,
+            "Width": 71,
+            "Height": 70,
+            "RelativeFilename": "MZQT_Logo2.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea5",
+            "X": 564,
+            "Y": 502,
+            "Width": 171,
+            "Height": 64,
+            "TextId": "__SingleUse_GX3K",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 53,
+              "Green": 106,
+              "Blue": 184
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "INACoilCurrent",
+            "X": 52,
+            "Y": 102,
+            "Width": 269,
+            "Height": 30,
+            "TextId": "__SingleUse_DQOA",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_Y3O8",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "offsetValue",
+            "X": 52,
+            "Y": 80,
+            "Width": 269,
+            "Height": 30,
+            "Visible": false,
+            "TextId": "__SingleUse_QHZS",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_P3MA",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "INASensorCurrent",
+            "X": 52,
+            "Y": 134,
+            "Width": 269,
+            "Height": 30,
+            "TextId": "__SingleUse_2OHI",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_LXO3",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "INACoilDriverCurrent",
+            "X": 81,
+            "Y": -56,
+            "Width": 260,
+            "Height": 36,
+            "TextId": "__SingleUse_X1RR",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_07TQ",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box2",
+            "Y": 214,
+            "Width": 261,
+            "Height": 81,
+            "Color": {
+              "Red": 143,
+              "Green": 143,
+              "Blue": 143
+            }
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "rightRowShift",
+            "X": 202,
+            "Y": 409,
+            "Width": 50,
+            "Height": 50,
+            "Visible": false,
+            "Pressed": "__generated\\icon_theme_images_navigation_arrow_forward_ios_50_50_FFFFFF.svg.png",
+            "Released": "__generated\\icon_theme_images_navigation_arrow_forward_ios_50_50_00FFFF.svg.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 95,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "TextArea",
+            "Name": "pixelShiftValue",
+            "X": 123,
+            "Y": 419,
+            "Width": 303,
+            "Height": 30,
+            "Visible": false,
+            "TextId": "__SingleUse_6S5B",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_9411",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "leftRowShift",
+            "X": 16,
+            "Y": 409,
+            "Width": 50,
+            "Height": 50,
+            "Visible": false,
+            "Pressed": "__generated\\icon_theme_images_navigation_arrow_back_ios_50_50_FFFFFF.svg.png",
+            "Released": "__generated\\icon_theme_images_navigation_arrow_back_ios_50_50_0000FF.svg.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 95,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "TextArea",
+            "Name": "FFTVal1",
+            "X": -121,
+            "Y": -131,
+            "Width": 303,
+            "Height": 30,
+            "TextId": "__SingleUse_GORG",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_BZLV",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "MaxVal",
+            "X": 100,
+            "Y": 319,
+            "Width": 303,
+            "Height": 30,
+            "TextId": "__SingleUse_NNAX",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_NQCF",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "pkpkVal",
+            "X": 239,
+            "Y": 498,
+            "Width": 303,
+            "Height": 30,
+            "TextId": "__SingleUse_MZ51",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_IQW0",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "FFTVal0",
+            "X": 16,
+            "Y": 229,
+            "Width": 307,
+            "Height": 45,
+            "TextId": "__SingleUse_S91A",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_XDZV",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "ScreenSelect",
+            "X": 8,
+            "Y": 7,
+            "Width": 110,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_action.png",
+            "TextId": "__SingleUse_6IQJ",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\tiny_round_action.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "ResetButton",
+            "X": 142,
+            "Y": 7,
+            "Width": 110,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_action.png",
+            "TextId": "__SingleUse_7LX4",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\tiny_round_action.json"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "MinVal",
+            "X": 358,
+            "Y": 501,
+            "Width": 303,
+            "Height": 30,
+            "TextId": "__SingleUse_TTTR",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_115T",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3",
+            "X": 261,
+            "Y": -1,
+            "Width": 539,
+            "Height": 48,
+            "TextId": "__SingleUse_5UGW",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 20,
+              "Green": 151,
+              "Blue": 197
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Batt1",
+            "X": 16,
+            "Y": 102,
+            "Width": 26,
+            "Height": 30,
+            "TextId": "__SingleUse_UUD5",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Batt2",
+            "X": 16,
+            "Y": 134,
+            "Width": 26,
+            "Height": 30,
+            "TextId": "__SingleUse_J6Y4",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea6",
+            "X": 2,
+            "Y": -56,
+            "Width": 57,
+            "Height": 30,
+            "TextId": "__SingleUse_0UZJ",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Max",
+            "X": 18,
+            "Y": 319,
+            "Width": 62,
+            "Height": 30,
+            "TextId": "__SingleUse_ACZT",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea6_1",
+            "X": 157,
+            "Y": 497,
+            "Width": 81,
+            "Height": 30,
+            "TextId": "__SingleUse_038S",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Min",
+            "X": 276,
+            "Y": 501,
+            "Width": 55,
+            "Height": 30,
+            "TextId": "__SingleUse_DYRL",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "SaveButton",
+            "X": 371,
+            "Y": 423,
+            "Width": 110,
+            "Height": 50,
+            "Visible": false,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_action.png",
+            "TextId": "__SingleUse_9DR1",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\tiny_round_action.json"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "TempCoil",
+            "X": 2,
+            "Y": 419,
+            "Width": 259,
+            "Height": 28,
+            "Visible": false,
+            "TextId": "__SingleUse_8MKH",
+            "TextRotation": "0",
+            "Color": {
+              "Green": 255
+            },
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "TempDri",
+            "X": 2,
+            "Y": 534,
+            "Width": 259,
+            "Height": 33,
+            "TextId": "__SingleUse_JUX0",
+            "TextRotation": "0",
+            "Color": {
+              "Green": 255
+            },
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "TimeRemainSecs",
+            "X": 1,
+            "Y": 446,
+            "Width": 259,
+            "Height": 33,
+            "Visible": false,
+            "TextId": "__SingleUse_C6WK",
+            "TextRotation": "0",
+            "Color": {
+              "Green": 255
+            },
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "TimeRemainMin",
+            "X": 1,
+            "Y": 446,
+            "Width": 259,
+            "Height": 33,
+            "Visible": false,
+            "TextId": "__SingleUse_5JFY",
+            "TextRotation": "0",
+            "Color": {
+              "Green": 255
+            },
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "leftButton",
+            "X": 183,
+            "Y": 343,
+            "Width": 50,
+            "Height": 50,
+            "Pressed": "__generated\\icon_theme_images_navigation_arrow_upward_50_50_FFFFFF.svg.png",
+            "Released": "__generated\\icon_theme_images_navigation_arrow_back_50_50_0000FF.svg.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 95,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "TextArea",
+            "Name": "TimeRemainMins",
+            "X": 1,
+            "Y": 446,
+            "Width": 259,
+            "Height": 33,
+            "TextId": "__SingleUse_A1BV",
+            "TextRotation": "0",
+            "Color": {
+              "Green": 255
+            },
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "downButton",
+            "X": 200,
+            "Y": 361,
+            "Width": 50,
+            "Height": 50,
+            "Pressed": "__generated\\icon_theme_images_navigation_arrow_downward_50_50_FFFFFF.svg.png",
+            "Released": "__generated\\icon_theme_images_navigation_arrow_downward_50_50_FF0000.svg.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 95,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "upButton",
+            "X": 200,
+            "Y": 326,
+            "Width": 50,
+            "Height": 50,
+            "Pressed": "__generated\\icon_theme_images_navigation_arrow_upward_50_50_FFFFFF.svg.png",
+            "Released": "__generated\\icon_theme_images_navigation_arrow_upward_50_50_00FF00.svg.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 95,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "rightButton",
+            "X": 217,
+            "Y": 343,
+            "Width": 50,
+            "Height": 50,
+            "Pressed": "__generated\\icon_theme_images_navigation_arrow_upward_50_50_FFFFFF.svg.png",
+            "Released": "__generated\\icon_theme_images_navigation_arrow_forward_50_50_00FFFF.svg.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 95,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Status",
+            "X": 8,
+            "Y": 66,
+            "Width": 46,
+            "Height": 18,
+            "TextId": "__SingleUse_22O7",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "EMB",
+            "X": 61,
+            "Y": 66,
+            "Width": 45,
+            "Height": 18,
+            "TextId": "__SingleUse_9B02",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_20GC",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "MOT",
+            "X": 113,
+            "Y": 66,
+            "Width": 46,
+            "Height": 18,
+            "TextId": "__SingleUse_8VQE",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_2403",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Slash",
+            "X": 107,
+            "Y": 66,
+            "Width": 4,
+            "Height": 18,
+            "TextId": "__SingleUse_U63V",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "experimentalSetup",
+            "X": 2,
+            "Y": 484,
+            "Width": 138,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_togglebutton_medium_round_text_on_action.png",
+            "Released": "__generated\\alternate_theme_images_widgets_togglebutton_medium_round_text_off_normal.png"
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "ScreenChange",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "ScreenSelect"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "MotorSetup"
+            }
+          },
+          {
+            "InteractionName": "Interaction8",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "SaveButton"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "SD_Card"
+            }
+          },
+          {
+            "InteractionName": "Interaction9",
+            "Trigger": {
+              "Type": "TriggerInteractionCompleted",
+              "InteractionToTriggerOn": "Interaction8"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "sendDataToPresenter"
+            }
+          },
+          {
+            "InteractionName": "Reset",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "ResetButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "Reset"
+            }
+          },
+          {
+            "InteractionName": "Scan",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "ScanButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "startScan"
+            }
+          },
+          {
+            "InteractionName": "StopScan",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "StopScanButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "stopScan"
+            }
+          },
+          {
+            "InteractionName": "RightShift",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "rightRowShift"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "rightShiftClicked"
+            }
+          },
+          {
+            "InteractionName": "leftShift",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "leftRowShift"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "leftShiftClicked"
+            }
+          },
+          {
+            "InteractionName": "ExperimentalSet",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "experimentalSetup"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "ExperimentalSetting"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "SD_Card",
+        "Components": [
+          {
+            "Type": "TextArea",
+            "Name": "File_Name_1",
+            "X": 79,
+            "Y": 311,
+            "Width": 125,
+            "Height": 30,
+            "TextId": "__SingleUse_6XEC",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "Box",
+            "Name": "box1",
+            "Y": 1,
+            "Width": 800,
+            "Height": 480,
+            "Color": {
+              "Red": 128,
+              "Green": 124,
+              "Blue": 124
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "SavedMsg",
+            "X": 313,
+            "Y": 401,
+            "Width": 449,
+            "Height": 31,
+            "TextId": "__SingleUse_WGWO",
+            "TextRotation": "0",
+            "Color": {
+              "Green": 255
+            },
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "SD_Folder",
+            "X": 31,
+            "Y": 211,
+            "Width": 240,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_JPFO",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "OK_Button",
+            "X": 16,
+            "Y": 421,
+            "Width": 110,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_action.png",
+            "TextId": "__SingleUse_7S5V",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\tiny_round_action.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "Cancel_Button",
+            "X": 16,
+            "Y": 11,
+            "Width": 110,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_action.png",
+            "TextId": "__SingleUse_RF5F",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\tiny_round_action.json"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3",
+            "X": 110,
+            "Y": 1,
+            "Width": 683,
+            "Height": 50,
+            "TextId": "__SingleUse_37TV",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255
+            }
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "ScreenSelect",
+            "X": 690,
+            "Y": 1,
+            "Width": 110,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_action.png",
+            "TextId": "__SingleUse_Z308",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\tiny_round_action.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "Format_SD",
+            "X": 31,
+            "Y": 121,
+            "Width": 240,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_XUHJ",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "File_Name",
+            "X": 79,
+            "Y": 311,
+            "Width": 125,
+            "Height": 30,
+            "TextId": "__SingleUse_GNQT",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "SD_file_flexButton",
+            "X": 313,
+            "Y": 302,
+            "Width": 449,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 449,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorder1",
+            "X": 313,
+            "Y": 301,
+            "Width": 449,
+            "Height": 51,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Text_Area_File_Name",
+            "X": 313,
+            "Y": 311,
+            "Width": 449,
+            "Height": 31,
+            "TextId": "__SingleUse_CALK",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "ScrollableContainer",
+            "Name": "FileScrol",
+            "X": 321,
+            "Y": 73,
+            "Width": 441,
+            "Height": 209,
+            "HorizontalScrollEnabled": true,
+            "VerticalScrollEnabled": true,
+            "ScrollbarsVisibleOnPressed": true,
+            "ScrollbarsAlpha": 255,
+            "Components": [
+              {
+                "Type": "ScrollList",
+                "Name": "FileList",
+                "X": 20,
+                "Y": 13,
+                "Width": 400,
+                "Height": 183,
+                "PaddingBefore": 5,
+                "PaddingAfter": 5,
+                "Snapping": true,
+                "ItemTemplateName": "Files",
+                "NumberofItems": 20,
+                "Easing": "Back",
+                "EasingOption": "Out",
+                "SwipeAcceleration": 1.0,
+                "DragAcceleration": 1.0,
+                "OverShootPercentage": 75
+              }
+            ]
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "ScreenSelect"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Raw"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "SD_Folder"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "New_Folder"
+            }
+          },
+          {
+            "InteractionName": "ButtonFile",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked"
+            },
+            "Action": {
+              "Type": "ActionCustom2",
+              "ActionCustomTypeName": "Call SD_Card keyboardSelectedVar",
+              "ParameterValue": "0",
+              "ActionComponent": "SD_Card"
+            }
+          },
+          {
+            "InteractionName": "ButtonCancel",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Cancel_Button"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "LineScan"
+            }
+          },
+          {
+            "InteractionName": "KeyBoardSelected",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerWhen",
+              "ActionCustomTypeName": "Call SD_Card keyboardSelectedVar"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "KeyBoardSelected"
+            }
+          },
+          {
+            "InteractionName": "ChangeToScreenKeyboard",
+            "Trigger": {
+              "Type": "TriggerInteractionCompleted",
+              "InteractionToTriggerOn": "KeyBoardSelected"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "ScreenKeyboard"
+            }
+          },
+          {
+            "InteractionName": "UpdateScreen",
+            "Trigger": {
+              "Type": "TriggerScreenTransitionBegins"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "UpdateScreen"
+            }
+          },
+          {
+            "InteractionName": "SD_File_FlexButton",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "SD_file_flexButton"
+            },
+            "Action": {
+              "Type": "ActionCustom2",
+              "ActionCustomTypeName": "Call SD_Card keyboardSelectedVar",
+              "ParameterValue": "0",
+              "ActionComponent": "SD_Card"
+            }
+          },
+          {
+            "InteractionName": "SD_Write_Data",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "OK_Button"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "SD_Write_Data"
+            }
+          },
+          {
+            "InteractionName": "Interaction3",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Format_SD"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "SDFormat"
+            }
+          }
+        ],
+        "CustomActions": [
+          {
+            "Name": "keyboardSelectedVar",
+            "HasValue": true,
+            "ValueType": "uint8_t"
+          }
+        ]
+      },
+      {
+        "Name": "ScreenKeyboard",
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "box1",
+            "Width": 800,
+            "Height": 480,
+            "Color": {
+              "Red": 128,
+              "Green": 124,
+              "Blue": 124
+            }
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "OK_Button",
+            "X": 16,
+            "Y": 421,
+            "Width": 110,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_action.png",
+            "TextId": "__SingleUse_N4AF",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\tiny_round_action.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "Cancel_Button",
+            "X": 16,
+            "Y": 11,
+            "Width": 110,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_action.png",
+            "TextId": "__SingleUse_IVB4",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\tiny_round_action.json"
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "ButtonCancel",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Cancel_Button"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "SD_Card"
+            }
+          },
+          {
+            "InteractionName": "ButtonOk",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "OK_Button"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "getBuffer"
+            }
+          },
+          {
+            "InteractionName": "ChangeToSD_Card",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerInteractionCompleted",
+              "InteractionToTriggerOn": "ButtonCancel"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "SD_Card"
+            }
+          },
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerInteractionCompleted",
+              "InteractionToTriggerOn": "ButtonOk"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "SD_Card"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "MotorSetup",
+        "CanvasBufferSize": 12000,
+        "Components": [
+          {
+            "Type": "TextArea",
+            "Name": "AdditonalSettings",
+            "X": 354,
+            "Y": 11,
+            "Width": 309,
+            "Height": 48,
+            "Visible": false,
+            "TextId": "__SingleUse_V60S",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "DynamicGraph",
+            "Name": "dynamicGraph1",
+            "X": 460,
+            "Y": 100,
+            "Width": 340,
+            "Height": 310,
+            "Visible": false,
+            "DataSeed": 1809301585,
+            "NumberOfValues": 128,
+            "MaxY": 3300.0,
+            "Precision": "1",
+            "LastIndex": 127,
+            "XAxisScale": 1.0,
+            "InsertRandomValues": true,
+            "PaddingTop": 25,
+            "GraphType": "GraphWrapClear",
+            "GraphDrawers": [
+              {
+                "Type": "LineDrawer",
+                "LineWidth": 3,
+                "FileNameImage": "",
+                "Color": {
+                  "Red": 255
+                }
+              }
+            ]
+          },
+          {
+            "Type": "Box",
+            "Name": "box1",
+            "Y": 100,
+            "Width": 800,
+            "Height": 380,
+            "LockPosition": true,
+            "Color": {
+              "Red": 128,
+              "Green": 124,
+              "Blue": 124
+            }
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorderCurrentZ",
+            "X": 362,
+            "Y": 329,
+            "Width": 150,
+            "Height": 50,
+            "Color": {
+              "Red": 255,
+              "Green": 255
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorderCurrentY",
+            "X": 362,
+            "Y": 260,
+            "Width": 150,
+            "Height": 50,
+            "Color": {
+              "Red": 255,
+              "Green": 255
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorderCurrentX",
+            "X": 362,
+            "Y": 190,
+            "Width": 150,
+            "Height": 50,
+            "Color": {
+              "Red": 255,
+              "Green": 255
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaCurrentTitle",
+            "X": 357,
+            "Y": 113,
+            "Width": 137,
+            "Height": 72,
+            "TextId": "__SingleUse_9NJK",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaCurrentZ",
+            "X": 368,
+            "Y": 330,
+            "Width": 144,
+            "Height": 48,
+            "TextId": "__SingleUse_U9H9",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_AT4V",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaCurrentY",
+            "X": 368,
+            "Y": 260,
+            "Width": 144,
+            "Height": 48,
+            "TextId": "__SingleUse_KHTU",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_OKWG",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaCurrentX",
+            "X": 368,
+            "Y": 191,
+            "Width": 144,
+            "Height": 48,
+            "TextId": "__SingleUse_GWN7",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_5J7J",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "flexButtonCurrentZ",
+            "X": 362,
+            "Y": 330,
+            "Width": 150,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 150,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "flexButtonCurrentY",
+            "X": 362,
+            "Y": 260,
+            "Width": 150,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 150,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "flexButtonCurrentX",
+            "X": 362,
+            "Y": 190,
+            "Width": 150,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 150,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "ZeroButton",
+            "X": 17,
+            "Y": 422,
+            "Width": 240,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_round_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_round_pressed.png",
+            "TextId": "__SingleUse_XXD7",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "ConfirmMotSetButton",
+            "X": 543,
+            "Y": 190,
+            "Width": 240,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_action.png",
+            "TextId": "__SingleUse_6HTP",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "ResetButton",
+            "X": 320,
+            "Y": 422,
+            "Width": 240,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_round_normal.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_round_active.png",
+            "TextId": "__SingleUse_VXOU",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "downButton",
+            "X": 110,
+            "Y": 100,
+            "Width": 100,
+            "Height": 100,
+            "Visible": false,
+            "LockPosition": true,
+            "Pressed": "__generated\\icon_theme_images_navigation_arrow_downward_100_100_FFFFFF.svg.png",
+            "Released": "__generated\\icon_theme_images_navigation_arrow_downward_100_100_FF0000.svg.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 95,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "upButton",
+            "Y": 100,
+            "Width": 100,
+            "Height": 100,
+            "Visible": false,
+            "LockPosition": true,
+            "Pressed": "__generated\\icon_theme_images_navigation_arrow_upward_100_100_FFFFFF.svg.png",
+            "Released": "__generated\\icon_theme_images_navigation_arrow_upward_100_100_00FF00.svg.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 95,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "ConfirmButton",
+            "X": 674,
+            "Y": 422,
+            "Width": 110,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_action.png",
+            "TextId": "__SingleUse_D05Q",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\tiny_round_action.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "DoneButton",
+            "X": 17,
+            "Y": 518,
+            "Width": 110,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_action.png",
+            "TextId": "__SingleUse_02YZ",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\tiny_round_action.json"
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorderStartY",
+            "X": 169,
+            "Y": 260,
+            "Width": 150,
+            "Height": 50,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaY_ID",
+            "X": 43,
+            "Y": 263,
+            "Width": 118,
+            "Height": 36,
+            "TextId": "__SingleUse_Q0YN",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            }
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorderStartZ",
+            "X": 169,
+            "Y": 329,
+            "Width": 150,
+            "Height": 50,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaZ_ID",
+            "X": 43,
+            "Y": 337,
+            "Width": 118,
+            "Height": 36,
+            "TextId": "__SingleUse_KG5S",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            }
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "averageSetup",
+            "Y": 240,
+            "Width": 240,
+            "Height": 50,
+            "Visible": false,
+            "LockPosition": true,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_6WQB",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "coilSetup",
+            "Width": 240,
+            "Height": 50,
+            "Visible": false,
+            "LockPosition": true,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_N9X8",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "biasSetup",
+            "Y": 80,
+            "Width": 240,
+            "Height": 50,
+            "Visible": false,
+            "LockPosition": true,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_7IGC",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "doneSetup",
+            "Y": 430,
+            "Width": 240,
+            "Height": 50,
+            "Visible": false,
+            "LockPosition": true,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_SB6S",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "PGASetup",
+            "Y": 156,
+            "Width": 240,
+            "Height": 50,
+            "Visible": false,
+            "LockPosition": true,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_SSBH",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "freqSetup",
+            "Y": 320,
+            "Width": 240,
+            "Height": 50,
+            "Visible": false,
+            "LockPosition": true,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_R1YQ",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "settingsTemp",
+            "X": 228,
+            "Y": 72,
+            "Width": 116,
+            "Height": 30,
+            "Visible": false,
+            "LockPosition": true,
+            "TextId": "__SingleUse_9FW3",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_N7IJ",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3",
+            "X": 274,
+            "Y": 11,
+            "Width": 274,
+            "Height": 48,
+            "TextId": "__SingleUse_ET6I",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "ScreenSelect",
+            "X": 690,
+            "Width": 110,
+            "Height": 50,
+            "Visible": false,
+            "LockPosition": true,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_action.png",
+            "TextId": "__SingleUse_BWFH",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\tiny_round_action.json"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "PGASet",
+            "X": 108,
+            "Y": 66,
+            "Width": 303,
+            "Height": 30,
+            "LockPosition": true,
+            "TextId": "__SingleUse_EYH1",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_5ZGF",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "freqSet",
+            "X": 108,
+            "Y": 329,
+            "Width": 303,
+            "Height": 30,
+            "Visible": false,
+            "TextId": "__SingleUse_HIQ6",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_QW5F",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "averageSet",
+            "X": 108,
+            "Y": 66,
+            "Width": 303,
+            "Height": 30,
+            "Visible": false,
+            "LockPosition": true,
+            "TextId": "__SingleUse_4ABT",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_M5NQ",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "coilSet",
+            "X": 108,
+            "Y": 6,
+            "Width": 116,
+            "Height": 30,
+            "LockPosition": true,
+            "TextId": "__SingleUse_9O48",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_CNST",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "biasSet",
+            "X": 108,
+            "Y": 35,
+            "Width": 303,
+            "Height": 30,
+            "LockPosition": true,
+            "TextId": "__SingleUse_54RW",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_9U8Y",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "Button",
+            "Name": "settingsClicked",
+            "Width": 100,
+            "Height": 100,
+            "LockPosition": true,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_icon_rounded_small_fill_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_icon_rounded_small_fill_normal.png",
+            "Preset": "alternate_theme\\presets\\button\\icon\\rounded\\small_fill_normal.json"
+          },
+          {
+            "Type": "Image",
+            "Name": "settingsImage",
+            "Width": 100,
+            "Height": 100,
+            "LockPosition": true,
+            "RelativeFilename": "__generated\\icon_theme_images_action_settings_100_100_FFFFFF.svg.png"
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "off",
+            "X": 33,
+            "Y": 225,
+            "Width": 170,
+            "Height": 60,
+            "Visible": false,
+            "LockPosition": true,
+            "Pressed": "__generated\\alternate_theme_images_widgets_togglebutton_large_rounded_text_off_normal.png",
+            "Released": "__generated\\alternate_theme_images_widgets_togglebutton_large_rounded_text_on_action.png"
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorderStartX",
+            "X": 169,
+            "Y": 190,
+            "Width": 150,
+            "Height": 50,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaX_ID",
+            "X": 43,
+            "Y": 197,
+            "Width": 118,
+            "Height": 36,
+            "TextId": "__SingleUse_ENA4",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaStartTitle",
+            "X": 189,
+            "Y": 113,
+            "Width": 116,
+            "Height": 72,
+            "TextId": "__SingleUse_U5RA",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaStartZ",
+            "X": 175,
+            "Y": 330,
+            "Width": 144,
+            "Height": 48,
+            "TextId": "__SingleUse_ZSZT",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_JFZM",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaStartY",
+            "X": 175,
+            "Y": 260,
+            "Width": 144,
+            "Height": 48,
+            "TextId": "__SingleUse_YSHU",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_JAPM",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaStartX",
+            "X": 175,
+            "Y": 190,
+            "Width": 144,
+            "Height": 48,
+            "TextId": "__SingleUse_MTOO",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_BU4I",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "X": 729,
+            "Y": 2,
+            "Width": 71,
+            "Height": 70,
+            "RelativeFilename": "MZQT_Logo2.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea5",
+            "X": 543,
+            "Y": -83,
+            "Width": 171,
+            "Height": 64,
+            "TextId": "__SingleUse_QKJJ",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 53,
+              "Green": 106,
+              "Blue": 184
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "flexButtonStartZ",
+            "X": 169,
+            "Y": 330,
+            "Width": 150,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 150,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "flexButtonStartY",
+            "X": 169,
+            "Y": 260,
+            "Width": 150,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 150,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "flexButtonStartX",
+            "X": 169,
+            "Y": 190,
+            "Width": 150,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 150,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Status",
+            "X": 8,
+            "Y": 110,
+            "Width": 46,
+            "Height": 18,
+            "TextId": "__SingleUse_8IWD",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "EMB",
+            "X": 61,
+            "Y": 110,
+            "Width": 33,
+            "Height": 18,
+            "TextId": "__SingleUse_YHRO",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "MOT",
+            "X": 100,
+            "Y": 110,
+            "Width": 34,
+            "Height": 18,
+            "TextId": "__SingleUse_AWTL",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Slash",
+            "X": 94,
+            "Y": 110,
+            "Width": 4,
+            "Height": 18,
+            "TextId": "__SingleUse_7NL9",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "Box",
+            "Name": "boxWait",
+            "Y": 100,
+            "Width": 800,
+            "Height": 380,
+            "Visible": false,
+            "Color": {
+              "Red": 255
+            },
+            "Alpha": 106
+          },
+          {
+            "Type": "TextArea",
+            "Name": "warningMsg2",
+            "Y": 192,
+            "Width": 800,
+            "Height": 164,
+            "Visible": false,
+            "TextId": "__SingleUse_8X64",
+            "TextRotation": "0"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "warningMsg",
+            "Y": 192,
+            "Width": 800,
+            "Height": 164,
+            "Visible": false,
+            "TextId": "__SingleUse_YJ9O",
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "confirmOK",
+            "X": 274,
+            "Y": 372,
+            "Width": 240,
+            "Height": 50,
+            "Visible": false,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_1PKK",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "ChangeScreen",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "settingsClicked"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "ScreenNumber"
+            }
+          },
+          {
+            "InteractionName": "ScreenChange",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "ScreenSelect"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "ScanSetup"
+            }
+          },
+          {
+            "InteractionName": "UpdateSettings",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "settingsClicked"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "updateSettings"
+            }
+          },
+          {
+            "InteractionName": "PGADown",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "downButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "downButtonClicked"
+            }
+          },
+          {
+            "InteractionName": "coilSettings",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "coilSetup"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "coilSettings"
+            }
+          },
+          {
+            "InteractionName": "BiasSettings",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "biasSetup"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "biasSettings"
+            }
+          },
+          {
+            "InteractionName": "doneSettings",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "doneSetup"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "doneConfigSettings"
+            }
+          },
+          {
+            "InteractionName": "coilOff",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "off"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "coilOff"
+            }
+          },
+          {
+            "InteractionName": "Interaction13",
+            "Trigger": {
+              "Type": "TriggerNone"
+            },
+            "Action": {
+              "Type": "ActionNone"
+            }
+          },
+          {
+            "InteractionName": "StartX",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "flexButtonStartX"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "StartXClicked"
+            }
+          },
+          {
+            "InteractionName": "StartY",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "flexButtonStartY"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "StartYClicked"
+            }
+          },
+          {
+            "InteractionName": "StartZ",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "flexButtonStartZ"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "StartZClicked"
+            }
+          },
+          {
+            "InteractionName": "Done",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "DoneButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "DoneSettings"
+            }
+          },
+          {
+            "InteractionName": "Confirm",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "ConfirmButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "GotoScanSetup"
+            }
+          },
+          {
+            "InteractionName": "PGAup",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "upButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "upButtonClicked"
+            }
+          },
+          {
+            "InteractionName": "PGASettings",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "PGASetup"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "PGASettings"
+            }
+          },
+          {
+            "InteractionName": "Reset",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "ResetButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "resetClicked"
+            }
+          },
+          {
+            "InteractionName": "Zero",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "ZeroButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "zeroClicked"
+            }
+          },
+          {
+            "InteractionName": "MotSet",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "ConfirmMotSetButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "MotSetButtonClicked"
+            }
+          },
+          {
+            "InteractionName": "offCoil",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "off"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "coilOff"
+            }
+          },
+          {
+            "InteractionName": "AverageSet",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "averageSetup"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "averageSettings"
+            }
+          },
+          {
+            "InteractionName": "ConfirmSafeSet",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "confirmOK"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "ConfirmSafeSet"
+            }
+          },
+          {
+            "InteractionName": "FreqSet",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "freqSetup"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "freqSettings"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "ScanSetup",
+        "CanvasBufferSize": 12000,
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "box1",
+            "Y": 100,
+            "Width": 800,
+            "Height": 380,
+            "Color": {
+              "Red": 128,
+              "Green": 124,
+              "Blue": 124
+            }
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "DoneButton",
+            "X": 166,
+            "Y": 422,
+            "Width": 110,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_action.png",
+            "TextId": "__SingleUse_LPLV",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\tiny_round_action.json"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "AdditonalSettings",
+            "X": 354,
+            "Y": 11,
+            "Width": 309,
+            "Height": 48,
+            "Visible": false,
+            "TextId": "__SingleUse_L3OT",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "DynamicGraph",
+            "Name": "dynamicGraph1",
+            "X": 302,
+            "Y": 100,
+            "Width": 443,
+            "Height": 311,
+            "Visible": false,
+            "DataSeed": 1809301585,
+            "NumberOfValues": 128,
+            "MaxY": 3300.0,
+            "Precision": "1",
+            "LastIndex": 127,
+            "XAxisScale": 1.0,
+            "InsertRandomValues": true,
+            "PaddingTop": 25,
+            "GraphType": "GraphWrapClear",
+            "GraphDrawers": [
+              {
+                "Type": "LineDrawer",
+                "LineWidth": 3,
+                "FileNameImage": "",
+                "Color": {
+                  "Red": 255
+                }
+              }
+            ]
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "downButton",
+            "X": 110,
+            "Y": 104,
+            "Width": 100,
+            "Height": 100,
+            "Visible": false,
+            "Pressed": "__generated\\icon_theme_images_navigation_arrow_downward_100_100_FFFFFF.svg.png",
+            "Released": "__generated\\icon_theme_images_navigation_arrow_downward_100_100_FF0000.svg.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 95,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "upButton",
+            "Y": 104,
+            "Width": 100,
+            "Height": 100,
+            "Visible": false,
+            "Pressed": "__generated\\icon_theme_images_navigation_arrow_upward_100_100_FFFFFF.svg.png",
+            "Released": "__generated\\icon_theme_images_navigation_arrow_upward_100_100_00FF00.svg.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 95,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "ConfirmButton",
+            "X": 680,
+            "Y": 422,
+            "Width": 110,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_action.png",
+            "TextId": "__SingleUse_17LO",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\tiny_round_action.json"
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorderStartY",
+            "X": 331,
+            "Y": 194,
+            "Width": 150,
+            "Height": 50,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaY_ID",
+            "X": 348,
+            "Y": 142,
+            "Width": 118,
+            "Height": 36,
+            "TextId": "__SingleUse_PPT4",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            }
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorderStartZ",
+            "X": 517,
+            "Y": 194,
+            "Width": 150,
+            "Height": 50,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaZ_ID",
+            "X": 533,
+            "Y": 142,
+            "Width": 118,
+            "Height": 36,
+            "TextId": "__SingleUse_87S5",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            }
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "averageSetup",
+            "Y": 240,
+            "Width": 240,
+            "Height": 50,
+            "Visible": false,
+            "LockPosition": true,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_U3N0",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "coilSetup",
+            "Y": -2,
+            "Width": 240,
+            "Height": 50,
+            "Visible": false,
+            "LockPosition": true,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_HN58",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "biasSetup",
+            "Y": 80,
+            "Width": 240,
+            "Height": 50,
+            "Visible": false,
+            "LockPosition": true,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_0BJ3",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "doneSetup",
+            "Y": 430,
+            "Width": 240,
+            "Height": 50,
+            "Visible": false,
+            "LockPosition": true,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_F18Y",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "PGASetup",
+            "Y": 160,
+            "Width": 240,
+            "Height": 50,
+            "Visible": false,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_WTEX",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "settingsTemp",
+            "X": 23,
+            "Y": 120,
+            "Width": 116,
+            "Height": 30,
+            "Visible": false,
+            "TextId": "__SingleUse_ML5A",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_A2WR",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3",
+            "X": 292,
+            "Y": 11,
+            "Width": 252,
+            "Height": 48,
+            "TextId": "__SingleUse_FXU4",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "ScreenSelect",
+            "X": 690,
+            "Width": 110,
+            "Height": 50,
+            "Visible": false,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_action.png",
+            "TextId": "__SingleUse_X02B",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\tiny_round_action.json"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "averageSet",
+            "X": 108,
+            "Y": 66,
+            "Width": 303,
+            "Height": 30,
+            "Visible": false,
+            "LockPosition": true,
+            "TextId": "__SingleUse_AOIR",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_UYS0",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "PGASet",
+            "X": 108,
+            "Y": 66,
+            "Width": 303,
+            "Height": 30,
+            "LockPosition": true,
+            "TextId": "__SingleUse_32BN",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_GCLO",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "coilSet",
+            "X": 108,
+            "Y": 6,
+            "Width": 116,
+            "Height": 30,
+            "LockPosition": true,
+            "TextId": "__SingleUse_SWV3",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_V3L3",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "biasSet",
+            "X": 108,
+            "Y": 35,
+            "Width": 303,
+            "Height": 30,
+            "LockPosition": true,
+            "TextId": "__SingleUse_120E",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_78EB",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "Button",
+            "Name": "settingsClicked",
+            "Width": 100,
+            "Height": 100,
+            "LockPosition": true,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_icon_rounded_small_fill_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_icon_rounded_small_fill_normal.png",
+            "Preset": "alternate_theme\\presets\\button\\icon\\rounded\\small_fill_normal.json"
+          },
+          {
+            "Type": "Image",
+            "Name": "settingsImage",
+            "Width": 100,
+            "Height": 100,
+            "LockPosition": true,
+            "RelativeFilename": "__generated\\icon_theme_images_action_settings_100_100_FFFFFF.svg.png"
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "off",
+            "X": 33,
+            "Y": 225,
+            "Width": 170,
+            "Height": 60,
+            "Visible": false,
+            "LockPosition": true,
+            "Pressed": "__generated\\alternate_theme_images_widgets_togglebutton_large_rounded_text_off_normal.png",
+            "Released": "__generated\\alternate_theme_images_widgets_togglebutton_large_rounded_text_on_action.png"
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorderStartX",
+            "X": 152,
+            "Y": 194,
+            "Width": 150,
+            "Height": 50,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaX_ID",
+            "X": 174,
+            "Y": 142,
+            "Width": 118,
+            "Height": 36,
+            "TextId": "__SingleUse_NN8M",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaStartTitle",
+            "X": 63,
+            "Y": 200,
+            "Width": 76,
+            "Height": 36,
+            "TextId": "__SingleUse_QQUI",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorderEndY",
+            "X": 331,
+            "Y": 264,
+            "Width": 150,
+            "Height": 50,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorderEndZ",
+            "X": 517,
+            "Y": 264,
+            "Width": 150,
+            "Height": 50,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorderEndX",
+            "X": 152,
+            "Y": 264,
+            "Width": 150,
+            "Height": 50,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaEndTitle",
+            "X": 66,
+            "Y": 271,
+            "Width": 70,
+            "Height": 36,
+            "TextId": "__SingleUse_SQVF",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorderStepY",
+            "X": 331,
+            "Y": 334,
+            "Width": 150,
+            "Height": 50,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorderStepZ",
+            "X": 517,
+            "Y": 333,
+            "Width": 150,
+            "Height": 50,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorderStepX",
+            "X": 151,
+            "Y": 334,
+            "Width": 150,
+            "Height": 50,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaStepTitle",
+            "X": 66,
+            "Y": 340,
+            "Width": 70,
+            "Height": 36,
+            "TextId": "__SingleUse_BHKN",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaStepZ",
+            "X": 523,
+            "Y": 333,
+            "Width": 144,
+            "Height": 48,
+            "TextId": "__SingleUse_UPAR",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_SC25",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaEndZ",
+            "X": 523,
+            "Y": 264,
+            "Width": 144,
+            "Height": 48,
+            "TextId": "__SingleUse_4133",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_G0CX",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaStartZ",
+            "X": 523,
+            "Y": 194,
+            "Width": 144,
+            "Height": 48,
+            "TextId": "__SingleUse_CNGI",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_MMJE",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaStepY",
+            "X": 337,
+            "Y": 332,
+            "Width": 144,
+            "Height": 48,
+            "TextId": "__SingleUse_U7PX",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_JUY3",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaEndY",
+            "X": 337,
+            "Y": 264,
+            "Width": 144,
+            "Height": 48,
+            "TextId": "__SingleUse_Z0T9",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_FQGH",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaStartY",
+            "X": 337,
+            "Y": 194,
+            "Width": 144,
+            "Height": 48,
+            "TextId": "__SingleUse_66IE",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_JTHN",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaStepX",
+            "X": 157,
+            "Y": 334,
+            "Width": 144,
+            "Height": 48,
+            "TextId": "__SingleUse_T3N5",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_FFFD",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaEndX",
+            "X": 158,
+            "Y": 264,
+            "Width": 144,
+            "Height": 48,
+            "TextId": "__SingleUse_GXCR",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_BFGU",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaStartX",
+            "X": 158,
+            "Y": 194,
+            "Width": 144,
+            "Height": 48,
+            "TextId": "__SingleUse_KBR0",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_6OPY",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "X": 729,
+            "Y": 2,
+            "Width": 71,
+            "Height": 70,
+            "RelativeFilename": "MZQT_Logo2.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea5",
+            "X": 590,
+            "Y": -106,
+            "Width": 171,
+            "Height": 64,
+            "TextId": "__SingleUse_QKFS",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 53,
+              "Green": 106,
+              "Blue": 184
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "flexButtonStepZ",
+            "X": 517,
+            "Y": 333,
+            "Width": 150,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 150,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "flexButtonEndZ",
+            "X": 517,
+            "Y": 264,
+            "Width": 150,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 150,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "flexButtonStartZ",
+            "X": 517,
+            "Y": 194,
+            "Width": 150,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 150,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "flexButtonStepY",
+            "X": 331,
+            "Y": 334,
+            "Width": 150,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 150,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "flexButtonEndY",
+            "X": 331,
+            "Y": 264,
+            "Width": 150,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 150,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "flexButtonStartY",
+            "X": 331,
+            "Y": 194,
+            "Width": 150,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 150,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "flexButtonStepX",
+            "X": 151,
+            "Y": 334,
+            "Width": 150,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 150,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "flexButtonEndX",
+            "X": 152,
+            "Y": 264,
+            "Width": 150,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 150,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "flexButtonStartX",
+            "X": 152,
+            "Y": 194,
+            "Width": 150,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 150,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "directionButton",
+            "X": 99,
+            "Y": 422,
+            "Width": 240,
+            "Height": 50,
+            "Visible": false,
+            "Pressed": "bidirectional.png",
+            "Released": "singlePass.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Status",
+            "X": 7,
+            "Y": 110,
+            "Width": 46,
+            "Height": 18,
+            "TextId": "__SingleUse_AXJD",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "EMB",
+            "X": 60,
+            "Y": 110,
+            "Width": 33,
+            "Height": 18,
+            "TextId": "__SingleUse_VQ1E",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "MOT",
+            "X": 99,
+            "Y": 110,
+            "Width": 34,
+            "Height": 18,
+            "TextId": "__SingleUse_SRIF",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Slash",
+            "X": 94,
+            "Y": 110,
+            "Width": 4,
+            "Height": 18,
+            "TextId": "__SingleUse_LSR9",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "ChangeScreen",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "settingsClicked"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "ScreenNumber"
+            }
+          },
+          {
+            "InteractionName": "ScreenChange",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "ScreenSelect"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "East",
+              "ActionComponent": "TwoDScan"
+            }
+          },
+          {
+            "InteractionName": "UpdateSettings",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "settingsClicked"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "updateSettings"
+            }
+          },
+          {
+            "InteractionName": "PGADown",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "downButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "downButtonClicked"
+            }
+          },
+          {
+            "InteractionName": "coilSettings",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "coilSetup"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "coilSettings"
+            }
+          },
+          {
+            "InteractionName": "BiasSettings",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "biasSetup"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "biasSettings"
+            }
+          },
+          {
+            "InteractionName": "doneSettings",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "doneSetup"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "doneConfigSettings"
+            }
+          },
+          {
+            "InteractionName": "coilOff",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "off"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "coilOff"
+            }
+          },
+          {
+            "InteractionName": "Interaction13",
+            "Trigger": {
+              "Type": "TriggerNone"
+            },
+            "Action": {
+              "Type": "ActionNone"
+            }
+          },
+          {
+            "InteractionName": "StartX",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "flexButtonStartX"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "StartXClicked"
+            }
+          },
+          {
+            "InteractionName": "EndX",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "flexButtonEndX"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "EndXClicked"
+            }
+          },
+          {
+            "InteractionName": "StepX",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "flexButtonStepX"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "StepXClicked"
+            }
+          },
+          {
+            "InteractionName": "StartY",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "flexButtonStartY"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "StartYClicked"
+            }
+          },
+          {
+            "InteractionName": "EndY",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "flexButtonEndY"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "EndYClicked"
+            }
+          },
+          {
+            "InteractionName": "StepY",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "flexButtonStepY"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "StepYClicked"
+            }
+          },
+          {
+            "InteractionName": "StartZ",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "flexButtonStartZ"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "StartZClicked"
+            }
+          },
+          {
+            "InteractionName": "EndZ",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "flexButtonEndZ"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "EndZClicked"
+            }
+          },
+          {
+            "InteractionName": "StepZ",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "flexButtonStepZ"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "StepZClicked"
+            }
+          },
+          {
+            "InteractionName": "Confirm",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "ConfirmButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "confirmClicked"
+            }
+          },
+          {
+            "InteractionName": "PGAup",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "upButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "upButtonClicked"
+            }
+          },
+          {
+            "InteractionName": "PGASettings",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "PGASetup"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "PGASettings"
+            }
+          },
+          {
+            "InteractionName": "BiDirecitonButton",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "directionButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "directionClicked"
+            }
+          },
+          {
+            "InteractionName": "DoneSet",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "DoneButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "DoneSettings"
+            }
+          },
+          {
+            "InteractionName": "offCoil",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "off"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "coilOff"
+            }
+          },
+          {
+            "InteractionName": "averageSet",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "averageSetup"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "averageSettings"
+            }
+          }
+        ],
+        "CustomActions": [
+          {
+            "Name": "action1"
+          }
+        ]
+      }
+    ],
+    "CustomContainerDefinitions": [
+      {
+        "Name": "SettingsContainer",
+        "Width": 240,
+        "Height": 480,
+        "Components": [
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "off",
+            "Y": 240,
+            "Width": 240,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_AXYG",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "PGASetup",
+            "Y": 160,
+            "Width": 240,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_6U0J",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "coilSetup",
+            "Width": 240,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_VNVE",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "biasSetup",
+            "Y": 80,
+            "Width": 240,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_34MZ",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "doneSetup",
+            "Y": 430,
+            "Width": 240,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_J7NS",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "coilSetup"
+            },
+            "Action": {
+              "Type": "ActionEmit",
+              "TriggerCustomTypeName": "SettingsContainer trigger1 happens",
+              "ParameterValue": "0"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "biasSetup"
+            },
+            "Action": {
+              "Type": "ActionEmit",
+              "TriggerCustomTypeName": "SettingsContainer trigger1 happens",
+              "ParameterValue": "1"
+            }
+          },
+          {
+            "InteractionName": "Interaction3",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "PGASetup"
+            },
+            "Action": {
+              "Type": "ActionEmit",
+              "TriggerCustomTypeName": "SettingsContainer trigger1 happens",
+              "ParameterValue": "2"
+            }
+          },
+          {
+            "InteractionName": "Interaction4",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "doneSetup"
+            },
+            "Action": {
+              "Type": "ActionEmit",
+              "TriggerCustomTypeName": "SettingsContainer trigger1 happens",
+              "ParameterValue": "4"
+            }
+          },
+          {
+            "InteractionName": "CoilSet",
+            "Trigger": {
+              "Type": "TriggerInteractionCompleted",
+              "InteractionToTriggerOn": "Interaction1"
+            },
+            "Action": {
+              "Type": "ActionExecuteCode",
+              "Code": "coilSetup.setVisible(true);\r\ncoilSetup.invalidate();\r\noff.setVisible(true);\r\noff.invalidate();\r\nbiasSetup.setVisible(false);\r\nbiasSetup.invalidate();\r\nPGASetup.setVisible(false);\r\nPGASetup.invalidate();\r\ndoneSetup.setXY(0, 430);"
+            }
+          },
+          {
+            "InteractionName": "BiasSet",
+            "Trigger": {
+              "Type": "TriggerInteractionCompleted",
+              "InteractionToTriggerOn": "Interaction2"
+            },
+            "Action": {
+              "Type": "ActionExecuteCode",
+              "Code": "coilSetup.setVisible(false);\r\ncoilSetup.invalidate();\r\nbiasSetup.setVisible(true);\r\nbiasSetup.invalidate();\r\nPGASetup.setVisible(false);\r\nPGASetup.invalidate();\r\nbiasSetup.setXY(0, 0);\r\nbiasSetup.invalidate();\r\noff.setVisible(false);\r\noff.invalidate();"
+            }
+          },
+          {
+            "InteractionName": "PGASet",
+            "Trigger": {
+              "Type": "TriggerInteractionCompleted",
+              "InteractionToTriggerOn": "Interaction3"
+            },
+            "Action": {
+              "Type": "ActionExecuteCode",
+              "Code": "coilSetup.setVisible(false);\r\ncoilSetup.invalidate();\r\nbiasSetup.setVisible(false);\r\nbiasSetup.invalidate();\r\nPGASetup.setVisible(true);\r\nPGASetup.invalidate();\r\nPGASetup.setXY(0, 0);\r\nPGASetup.invalidate();\r\noff.setVisible(false);\r\noff.invalidate();"
+            }
+          },
+          {
+            "InteractionName": "DoneSet",
+            "Trigger": {
+              "Type": "TriggerInteractionCompleted",
+              "InteractionToTriggerOn": "Interaction4"
+            },
+            "Action": {
+              "Type": "ActionExecuteCode",
+              "Code": "coilSetup.setVisible(true);\r\ncoilSetup.invalidate();\r\nbiasSetup.setVisible(true);\r\nbiasSetup.invalidate();\r\nPGASetup.setVisible(true);\r\nPGASetup.invalidate();\r\ncoilSetup.setXY(0, 0);\r\ncoilSetup.invalidate();\r\nbiasSetup.setXY(0, 80);\r\nbiasSetup.invalidate();\r\nPGASetup.setXY(0, 160);\r\nPGASetup.invalidate();\r\noff.setVisible(false);\r\noff.invalidate();"
+            }
+          },
+          {
+            "InteractionName": "Interaction5",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "off"
+            },
+            "Action": {
+              "Type": "ActionEmit",
+              "TriggerCustomTypeName": "SettingsContainer trigger1 happens",
+              "ParameterValue": "3"
+            }
+          }
+        ],
+        "CustomTriggers": [
+          {
+            "Name": "trigger1",
+            "Description": "Buttons",
+            "HasValue": true,
+            "ValueType": "int8_t"
+          }
+        ]
+      },
+      {
+        "Name": "Files",
+        "Width": 400,
+        "Height": 30,
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "box2",
+            "Width": 400,
+            "Height": 30,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea",
+            "Width": 400,
+            "Height": 30,
+            "TextId": "__SingleUse_Y0MJ",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_VW6C",
+              "UseBuffer": true,
+              "BufferSize": 20
+            }
+          }
+        ],
+        "Interactions": []
+      }
+    ],
+    "Name": "CUI_Display_V1",
+    "Resolution": {
+      "Width": 800,
+      "Height": 480
+    },
+    "SelectedColorDepth": 24,
+    "StartupScreenName": "MotorSetup",
+    "SelectedStartupLanguage": "GB",
+    "TouchGfxPath": "../Middlewares/ST/touchgfx",
+    "UIPath": ".",
+    "AvailableColorDepths": [
+      24
+    ],
+    "AvailableLCDs": {
+      "16": "LCD16bpp",
+      "24": "LCD24bpp"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [
+      {
+        "Width": 800,
+        "Height": 480
+      }
+    ],
+    "PhysicalButtons": [],
+    "FrameworkFeatures": {
+      "LCD24bpp": {
+        "Id": "LCD24bpp",
+        "IsEnabled": true
+      }
+    },
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "PostGenerateTargetCommand": "touchgfx update_project",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "CompileTargetCommandOverride": "make -f ../../gcc/Makefile -j8",
+    "FlashTargetCommandOverride": "make -f ../../gcc/Makefile flash",
+    "FlashTargetIntCommandOverride": "make -f ../../gcc/Makefile intflash",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Landscape",
+    "Family": "STM32H7",
+    "SubFamily": "STM32H747/757",
+    "Toolchain": "STM32CubeIDE",
+    "Platform": "m7",
+    "ProjectFile": "../../STM32H747I-DISCO.ioc",
+    "OptionalComponentsRoot": "../Middlewares/ST/touchgfx_components",
+    "OptionalComponents": [],
+    "AdditionalFeatures": [
+      "CWRVector",
+      "VectorFonts",
+      "Video"
+    ]
+  },
+  "Version": "4.24.0",
+  "CreatedBy": "4.24.0"
+}

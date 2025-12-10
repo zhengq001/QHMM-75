@@ -1309,7 +1309,7 @@ void PrintTask(void *argument)
         if (tickCount % 2 == 0)
         {
             // 更新UI显示的电压值
-            updateUIVoltage(val);
+          //  updateUIVoltage(val);
         }
 
         // 数值增加

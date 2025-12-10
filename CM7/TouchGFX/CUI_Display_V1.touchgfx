@@ -5942,6 +5942,30 @@
             "Name": "action1"
           }
         ]
+      },
+      {
+        "Name": "ScreenZQ1",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "Width": 800,
+            "Height": 480,
+            "RelativeFilename": "bgImage1.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textAreaVal1",
+            "X": 319,
+            "Y": 342,
+            "Width": 382,
+            "Height": 30,
+            "TextId": "__SingleUse_AQM7",
+            "TextRotation": "0",
+            "AutoSize": true
+          }
+        ],
+        "Interactions": []
       }
     ],
     "CustomContainerDefinitions": [
@@ -6218,7 +6242,7 @@
       "Height": 480
     },
     "SelectedColorDepth": 24,
-    "StartupScreenName": "MotorSetup",
+    "StartupScreenName": "ScreenZQ1",
     "SelectedStartupLanguage": "GB",
     "TouchGfxPath": "../Middlewares/ST/touchgfx",
     "UIPath": ".",
@@ -6272,6 +6296,6 @@
       "Video"
     ]
   },
-  "Version": "4.24.0",
+  "Version": "4.25.0",
   "CreatedBy": "4.24.0"
 }

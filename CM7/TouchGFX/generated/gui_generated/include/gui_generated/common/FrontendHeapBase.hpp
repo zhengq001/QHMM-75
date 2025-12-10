@@ -28,6 +28,8 @@
 #include <gui/motorsetup_screen/MotorSetupPresenter.hpp>
 #include <gui/scansetup_screen/ScanSetupView.hpp>
 #include <gui/scansetup_screen/ScanSetupPresenter.hpp>
+#include <gui/screenzq1_screen/ScreenZQ1View.hpp>
+#include <gui/screenzq1_screen/ScreenZQ1Presenter.hpp>
 
 
 /**
@@ -57,7 +59,8 @@ public:
             touchgfx::meta::TypeList< ScreenKeyboardView,
             touchgfx::meta::TypeList< MotorSetupView,
             touchgfx::meta::TypeList< ScanSetupView,
-            touchgfx::meta::Nil > > > > > >
+            touchgfx::meta::TypeList< ScreenZQ1View,
+            touchgfx::meta::Nil > > > > > > >
             > GeneratedViewTypes;
 
     /**
@@ -76,7 +79,8 @@ public:
             touchgfx::meta::TypeList< ScreenKeyboardPresenter,
             touchgfx::meta::TypeList< MotorSetupPresenter,
             touchgfx::meta::TypeList< ScanSetupPresenter,
-            touchgfx::meta::Nil > > > > > >
+            touchgfx::meta::TypeList< ScreenZQ1Presenter,
+            touchgfx::meta::Nil > > > > > > >
             > GeneratedPresenterTypes;
 
     /**
@@ -100,7 +104,7 @@ public:
 
     virtual void gotoStartScreen(FrontendApplication& app)
     {
-        app.gotoMotorSetupScreenNoTransition();
+        app.gotoScreenZQ1ScreenNoTransition();
     }
 protected:
     FrontendHeapBase(touchgfx::AbstractPartition& presenters, touchgfx::AbstractPartition& views, touchgfx::AbstractPartition& transitions, FrontendApplication& app)

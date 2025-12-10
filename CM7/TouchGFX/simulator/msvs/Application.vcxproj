@@ -47,6 +47,9 @@
     <ClCompile Include="..\..\gui\src\twodscan_screen\TwoDScanPresenter.cpp"/>
     <ClCompile Include="..\..\gui\src\twodscan_screen\TwoDScanView.cpp"/>
     <ClCompile Include="..\..\generated\gui_generated\src\twodscan_screen\TwoDScanViewBase.cpp"/>
+    <ClCompile Include="..\..\gui\src\screenzq1_screen\ScreenZQ1Presenter.cpp"/>
+    <ClCompile Include="..\..\gui\src\screenzq1_screen\ScreenZQ1View.cpp"/>
+    <ClCompile Include="..\..\generated\gui_generated\src\screenzq1_screen\ScreenZQ1ViewBase.cpp"/>
   </ItemGroup>
   <ItemGroup>
     <None Include="$(ApplicationRoot)\assets\texts\texts.xml"/>
@@ -225,6 +228,9 @@
     <ClInclude Include="..\..\gui\include\gui\twodscan_screen\TwoDScanPresenter.hpp"/>
     <ClInclude Include="..\..\gui\include\gui\twodscan_screen\TwoDScanView.hpp"/>
     <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\twodscan_screen\TwoDScanViewBase.hpp"/>
+    <ClInclude Include="..\..\gui\include\gui\screenzq1_screen\ScreenZQ1Presenter.hpp"/>
+    <ClInclude Include="..\..\gui\include\gui\screenzq1_screen\ScreenZQ1View.hpp"/>
+    <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\screenzq1_screen\ScreenZQ1ViewBase.hpp"/>
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="$(ApplicationRoot)\generated\simulator\touchgfx.rc"/>

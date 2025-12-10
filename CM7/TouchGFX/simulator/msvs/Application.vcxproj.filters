@@ -268,6 +268,18 @@
     <Filter Include="Header Files\generated\simulator\include\simulator\video">
       <UniqueIdentifier>F8DA8A10-7ADE-3A43-B8C6-8B0C84BB1C3B</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\gui\screenzq1_screen">
+      <UniqueIdentifier>2D95E334-27AA-9FC6-AF6E-77D9D14D5DDE</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\gui\screenzq1_screen">
+      <UniqueIdentifier>0A68C5F9-0D53-D495-7E21-E90108C6F477</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\generated\gui_generated\screenzq1_screen">
+      <UniqueIdentifier>FB18DC24-F6E4-2987-53AD-72F0853D5F85</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\generated\gui_generated\screenzq1_screen">
+      <UniqueIdentifier>67ACD5D5-063A-1BC1-99D2-51F2462054B2</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="$(TouchGFXReleasePath)\framework\source\platform\driver\touch\SDL2TouchController.cpp">
@@ -377,6 +389,15 @@
     </ClCompile>
     <ClCompile Include="..\..\generated\gui_generated\src\twodscan_screen\TwoDScanViewBase.cpp">
       <Filter>Source Files\generated\gui_generated\twodscan_screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gui\src\screenzq1_screen\ScreenZQ1Presenter.cpp">
+      <Filter>Source Files\gui\screenzq1_screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gui\src\screenzq1_screen\ScreenZQ1View.cpp">
+      <Filter>Source Files\gui\screenzq1_screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\generated\gui_generated\src\screenzq1_screen\ScreenZQ1ViewBase.cpp">
+      <Filter>Source Files\generated\gui_generated\screenzq1_screen</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -903,6 +924,15 @@
     </ClInclude>
     <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\twodscan_screen\TwoDScanViewBase.hpp">
       <Filter>Header Files\generated\gui_generated\twodscan_screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\gui\include\gui\screenzq1_screen\ScreenZQ1Presenter.hpp">
+      <Filter>Header Files\gui\screenzq1_screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\gui\include\gui\screenzq1_screen\ScreenZQ1View.hpp">
+      <Filter>Header Files\gui\screenzq1_screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\screenzq1_screen\ScreenZQ1ViewBase.hpp">
+      <Filter>Header Files\generated\gui_generated\screenzq1_screen</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

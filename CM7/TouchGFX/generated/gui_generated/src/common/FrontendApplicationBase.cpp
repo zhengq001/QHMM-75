@@ -23,6 +23,8 @@
 #include <gui/motorsetup_screen/MotorSetupPresenter.hpp>
 #include <gui/scansetup_screen/ScanSetupView.hpp>
 #include <gui/scansetup_screen/ScanSetupPresenter.hpp>
+#include <gui/screenzq1_screen/ScreenZQ1View.hpp>
+#include <gui/screenzq1_screen/ScreenZQ1Presenter.hpp>
 
 using namespace touchgfx;
 
@@ -143,4 +145,17 @@ void FrontendApplicationBase::gotoScanSetupScreenNoTransition()
 void FrontendApplicationBase::gotoScanSetupScreenNoTransitionImpl()
 {
     touchgfx::makeTransition<ScanSetupView, ScanSetupPresenter, touchgfx::NoTransition, Model >(&currentScreen, &currentPresenter, frontendHeap, &currentTransition, &model);
+}
+
+// ScreenZQ1
+
+void FrontendApplicationBase::gotoScreenZQ1ScreenNoTransition()
+{
+    transitionCallback = touchgfx::Callback<FrontendApplicationBase>(this, &FrontendApplicationBase::gotoScreenZQ1ScreenNoTransitionImpl);
+    pendingScreenTransitionCallback = &transitionCallback;
+}
+
+void FrontendApplicationBase::gotoScreenZQ1ScreenNoTransitionImpl()
+{
+    touchgfx::makeTransition<ScreenZQ1View, ScreenZQ1Presenter, touchgfx::NoTransition, Model >(&currentScreen, &currentPresenter, frontendHeap, &currentTransition, &model);
 }

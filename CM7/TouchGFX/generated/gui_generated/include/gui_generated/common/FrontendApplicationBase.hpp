@@ -17,7 +17,7 @@ public:
 
     virtual void changeToStartScreen()
     {
-        gotoMotorSetupScreenNoTransition();
+        gotoScreenZQ1ScreenNoTransition();
     }
 
     // Raw
@@ -42,6 +42,9 @@ public:
 
     // ScanSetup
     void gotoScanSetupScreenNoTransition();
+
+    // ScreenZQ1
+    void gotoScreenZQ1ScreenNoTransition();
 
 protected:
     touchgfx::Callback<FrontendApplicationBase> transitionCallback;
@@ -70,6 +73,9 @@ protected:
 
     // ScanSetup
     void gotoScanSetupScreenNoTransitionImpl();
+
+    // ScreenZQ1
+    void gotoScreenZQ1ScreenNoTransitionImpl();
 };
 
 #endif // FRONTENDAPPLICATIONBASE_HPP
